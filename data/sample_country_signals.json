@@ -1,0 +1,926 @@
+{
+  "defaults": {
+    "governance_stability": {
+      "historical": 0.0,
+      "current": 0.05,
+      "trajectory": 0.0,
+      "note": "Replace with governance and stability data series.",
+      "evidence_refs": ["placeholder:governance-series"]
+    },
+    "policy_continuity": {
+      "historical": 0.0,
+      "current": 0.0,
+      "trajectory": 0.0,
+      "note": "Replace with election-cycle and policy-continuity tracking.",
+      "evidence_refs": ["placeholder:policy-continuity"]
+    },
+    "conflict_pressure": {
+      "historical": -0.05,
+      "current": -0.05,
+      "trajectory": -0.02,
+      "note": "Replace with conflict, insecurity, and disruption indicators.",
+      "evidence_refs": ["placeholder:conflict-risk"]
+    },
+    "climate_diplomacy": {
+      "historical": 0.0,
+      "current": 0.05,
+      "trajectory": 0.05,
+      "note": "Replace with international climate cooperation indicators.",
+      "evidence_refs": ["placeholder:climate-diplomacy"]
+    },
+    "administrative_capacity": {
+      "historical": 0.0,
+      "current": 0.0,
+      "trajectory": 0.05,
+      "note": "Replace with state-capacity and implementation datasets.",
+      "evidence_refs": ["placeholder:state-capacity"]
+    },
+    "legislative_momentum": {
+      "historical": 0.0,
+      "current": 0.05,
+      "trajectory": 0.05,
+      "note": "Replace with climate bill and policy pipeline tracking.",
+      "evidence_refs": ["placeholder:legislation"]
+    },
+    "implementation_delivery": {
+      "historical": -0.05,
+      "current": 0.0,
+      "trajectory": 0.05,
+      "note": "Replace with policy-delivery scorecards and execution data.",
+      "evidence_refs": ["placeholder:implementation"]
+    },
+    "sectoral_alignment": {
+      "historical": 0.0,
+      "current": 0.0,
+      "trajectory": 0.05,
+      "note": "Replace with energy, transport, industry, and land-use policy alignment.",
+      "evidence_refs": ["placeholder:sectoral-alignment"]
+    },
+    "enforcement_quality": {
+      "historical": -0.05,
+      "current": 0.0,
+      "trajectory": 0.05,
+      "note": "Replace with enforcement and compliance signals.",
+      "evidence_refs": ["placeholder:enforcement"]
+    },
+    "policy_predictability": {
+      "historical": 0.0,
+      "current": 0.0,
+      "trajectory": 0.0,
+      "note": "Replace with policy stability and reversal risk tracking.",
+      "evidence_refs": ["placeholder:predictability"]
+    },
+    "green_budget_priority": {
+      "historical": -0.05,
+      "current": 0.0,
+      "trajectory": 0.05,
+      "note": "Replace with budget allocation and green public spending data.",
+      "evidence_refs": ["placeholder:green-budget"]
+    },
+    "fossil_lock_in": {
+      "historical": -0.2,
+      "current": -0.15,
+      "trajectory": 0.05,
+      "note": "Replace with fossil subsidies, capacity additions, and exposure data.",
+      "evidence_refs": ["placeholder:fossil-lock-in"]
+    },
+    "industrial_expansion_pressure": {
+      "historical": -0.1,
+      "current": -0.15,
+      "trajectory": -0.02,
+      "note": "Replace with industrial expansion and resource intensity data.",
+      "evidence_refs": ["placeholder:industrial-growth"]
+    },
+    "clean_investment_momentum": {
+      "historical": 0.0,
+      "current": 0.1,
+      "trajectory": 0.1,
+      "note": "Replace with clean energy and low-carbon investment data.",
+      "evidence_refs": ["placeholder:clean-investment"]
+    },
+    "adaptation_spending": {
+      "historical": -0.05,
+      "current": 0.0,
+      "trajectory": 0.05,
+      "note": "Replace with adaptation finance and resilience budget data.",
+      "evidence_refs": ["placeholder:adaptation-finance"]
+    },
+    "warming_and_temperature_pressure": {
+      "historical": -0.15,
+      "current": -0.2,
+      "trajectory": -0.05,
+      "note": "Replace with temperature anomalies and warming trend series.",
+      "evidence_refs": ["placeholder:warming-pressure"]
+    },
+    "forest_and_land_change": {
+      "historical": -0.05,
+      "current": 0.0,
+      "trajectory": 0.05,
+      "note": "Replace with forest cover, land degradation, and biodiversity data.",
+      "evidence_refs": ["placeholder:forest-land"]
+    },
+    "water_and_ocean_stress": {
+      "historical": -0.1,
+      "current": -0.15,
+      "trajectory": -0.05,
+      "note": "Replace with water stress, river systems, and ocean condition data.",
+      "evidence_refs": ["placeholder:water-ocean"]
+    },
+    "disaster_extremes": {
+      "historical": -0.1,
+      "current": -0.2,
+      "trajectory": -0.05,
+      "note": "Replace with disaster losses and extreme-event frequency data.",
+      "evidence_refs": ["placeholder:disaster-extremes"]
+    },
+    "environmental_governance": {
+      "historical": 0.0,
+      "current": 0.05,
+      "trajectory": 0.05,
+      "note": "Replace with environmental policy, budget, and compliance data.",
+      "evidence_refs": ["placeholder:environmental-governance"]
+    },
+    "terrain_fragility": {
+      "historical": -0.05,
+      "current": -0.1,
+      "trajectory": 0.0,
+      "note": "Replace with topography, landslide, and erosion data.",
+      "evidence_refs": ["placeholder:terrain-fragility"]
+    },
+    "watershed_dependence": {
+      "historical": -0.05,
+      "current": -0.05,
+      "trajectory": -0.02,
+      "note": "Replace with river basin and upstream-downstream dependence data.",
+      "evidence_refs": ["placeholder:watershed"]
+    },
+    "coastal_exposure": {
+      "historical": -0.1,
+      "current": -0.15,
+      "trajectory": -0.03,
+      "note": "Replace with sea-level, storm surge, and coastal exposure data.",
+      "evidence_refs": ["placeholder:coastal-exposure"]
+    },
+    "mobility_and_displacement": {
+      "historical": -0.05,
+      "current": -0.1,
+      "trajectory": -0.05,
+      "note": "Replace with climate migration, relocation, and displacement data.",
+      "evidence_refs": ["placeholder:mobility-displacement"]
+    },
+    "urban_land_pressure": {
+      "historical": -0.1,
+      "current": -0.1,
+      "trajectory": -0.02,
+      "note": "Replace with urban heat, land conversion, and settlement expansion data.",
+      "evidence_refs": ["placeholder:urban-land"]
+    },
+    "imported_emissions_exposure": {
+      "historical": -0.05,
+      "current": -0.1,
+      "trajectory": -0.02,
+      "note": "Replace with embodied import emissions and exposure data.",
+      "evidence_refs": ["placeholder:imported-emissions"]
+    },
+    "exported_pollution_footprint": {
+      "historical": -0.05,
+      "current": -0.1,
+      "trajectory": -0.02,
+      "note": "Replace with exported pollution and offshore footprint data.",
+      "evidence_refs": ["placeholder:exported-pollution"]
+    },
+    "shared_basin_dependency": {
+      "historical": -0.05,
+      "current": -0.05,
+      "trajectory": -0.02,
+      "note": "Replace with shared ecosystem and basin dependence data.",
+      "evidence_refs": ["placeholder:shared-basin"]
+    },
+    "regional_hazard_propagation": {
+      "historical": -0.05,
+      "current": -0.1,
+      "trajectory": -0.05,
+      "note": "Replace with regional hazard transmission data.",
+      "evidence_refs": ["placeholder:regional-hazard"]
+    },
+    "supply_chain_climate_leakage": {
+      "historical": -0.05,
+      "current": -0.1,
+      "trajectory": -0.02,
+      "note": "Replace with supply-chain leakage and embodied carbon data.",
+      "evidence_refs": ["placeholder:supply-chain"]
+    }
+  },
+  "countries": {
+    "CHN": {
+      "governance_stability": {
+        "historical": 0.15,
+        "current": 0.2,
+        "trajectory": 0.0,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:chn-governance"]
+      },
+      "administrative_capacity": {
+        "historical": 0.15,
+        "current": 0.25,
+        "trajectory": 0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:chn-capacity"]
+      },
+      "legislative_momentum": {
+        "historical": 0.1,
+        "current": 0.2,
+        "trajectory": 0.1,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:chn-policy"]
+      },
+      "implementation_delivery": {
+        "historical": 0.05,
+        "current": 0.1,
+        "trajectory": 0.1,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:chn-implementation"]
+      },
+      "fossil_lock_in": {
+        "historical": -0.35,
+        "current": -0.35,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:chn-fossil"]
+      },
+      "industrial_expansion_pressure": {
+        "historical": -0.25,
+        "current": -0.25,
+        "trajectory": -0.02,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:chn-industry"]
+      },
+      "clean_investment_momentum": {
+        "historical": 0.15,
+        "current": 0.35,
+        "trajectory": 0.15,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:chn-clean"]
+      },
+      "exported_pollution_footprint": {
+        "historical": -0.2,
+        "current": -0.25,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:chn-exported-pollution"]
+      },
+      "supply_chain_climate_leakage": {
+        "historical": -0.15,
+        "current": -0.2,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:chn-supply-chain"]
+      }
+    },
+    "USA": {
+      "governance_stability": {
+        "historical": 0.15,
+        "current": 0.05,
+        "trajectory": 0.0,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:usa-governance"]
+      },
+      "policy_predictability": {
+        "historical": -0.05,
+        "current": -0.15,
+        "trajectory": 0.0,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:usa-predictability"]
+      },
+      "legislative_momentum": {
+        "historical": 0.05,
+        "current": 0.1,
+        "trajectory": 0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:usa-policy"]
+      },
+      "clean_investment_momentum": {
+        "historical": 0.1,
+        "current": 0.3,
+        "trajectory": 0.1,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:usa-clean"]
+      },
+      "fossil_lock_in": {
+        "historical": -0.3,
+        "current": -0.25,
+        "trajectory": 0.02,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:usa-fossil"]
+      },
+      "disaster_extremes": {
+        "historical": -0.2,
+        "current": -0.3,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:usa-disasters"]
+      },
+      "coastal_exposure": {
+        "historical": -0.15,
+        "current": -0.2,
+        "trajectory": -0.03,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:usa-coastal"]
+      },
+      "imported_emissions_exposure": {
+        "historical": -0.1,
+        "current": -0.2,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:usa-imports"]
+      }
+    },
+    "IND": {
+      "governance_stability": {
+        "historical": 0.05,
+        "current": 0.1,
+        "trajectory": 0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:ind-governance"]
+      },
+      "climate_diplomacy": {
+        "historical": 0.1,
+        "current": 0.2,
+        "trajectory": 0.1,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:ind-diplomacy"]
+      },
+      "clean_investment_momentum": {
+        "historical": 0.1,
+        "current": 0.25,
+        "trajectory": 0.15,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:ind-clean"]
+      },
+      "industrial_expansion_pressure": {
+        "historical": -0.2,
+        "current": -0.3,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:ind-industry"]
+      },
+      "adaptation_spending": {
+        "historical": 0.0,
+        "current": 0.05,
+        "trajectory": 0.1,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:ind-adaptation"]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": -0.2,
+        "current": -0.25,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:ind-warming"]
+      },
+      "water_and_ocean_stress": {
+        "historical": -0.2,
+        "current": -0.3,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:ind-water"]
+      },
+      "mobility_and_displacement": {
+        "historical": -0.15,
+        "current": -0.25,
+        "trajectory": -0.08,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:ind-mobility"]
+      },
+      "shared_basin_dependency": {
+        "historical": -0.1,
+        "current": -0.2,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:ind-basin"]
+      }
+    },
+    "RUS": {
+      "climate_diplomacy": {
+        "historical": -0.1,
+        "current": -0.25,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:rus-diplomacy"]
+      },
+      "policy_predictability": {
+        "historical": -0.1,
+        "current": -0.2,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:rus-policy"]
+      },
+      "fossil_lock_in": {
+        "historical": -0.35,
+        "current": -0.4,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:rus-fossil"]
+      },
+      "clean_investment_momentum": {
+        "historical": -0.05,
+        "current": -0.1,
+        "trajectory": 0.0,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:rus-clean"]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": -0.2,
+        "current": -0.3,
+        "trajectory": -0.08,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:rus-warming"]
+      },
+      "exported_pollution_footprint": {
+        "historical": -0.2,
+        "current": -0.3,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:rus-exported-pollution"]
+      }
+    },
+    "JPN": {
+      "governance_stability": {
+        "historical": 0.2,
+        "current": 0.25,
+        "trajectory": 0.0,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:jpn-governance"]
+      },
+      "green_budget_priority": {
+        "historical": 0.05,
+        "current": 0.1,
+        "trajectory": 0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:jpn-budget"]
+      },
+      "clean_investment_momentum": {
+        "historical": 0.1,
+        "current": 0.2,
+        "trajectory": 0.1,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:jpn-clean"]
+      },
+      "coastal_exposure": {
+        "historical": -0.2,
+        "current": -0.25,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:jpn-coastal"]
+      },
+      "disaster_extremes": {
+        "historical": -0.2,
+        "current": -0.25,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:jpn-disasters"]
+      },
+      "imported_emissions_exposure": {
+        "historical": -0.1,
+        "current": -0.15,
+        "trajectory": -0.03,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:jpn-imports"]
+      }
+    },
+    "DEU": {
+      "legislative_momentum": {
+        "historical": 0.2,
+        "current": 0.3,
+        "trajectory": 0.1,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:deu-policy"]
+      },
+      "enforcement_quality": {
+        "historical": 0.15,
+        "current": 0.25,
+        "trajectory": 0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:deu-enforcement"]
+      },
+      "green_budget_priority": {
+        "historical": 0.1,
+        "current": 0.2,
+        "trajectory": 0.1,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:deu-budget"]
+      },
+      "fossil_lock_in": {
+        "historical": -0.1,
+        "current": -0.05,
+        "trajectory": 0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:deu-fossil"]
+      },
+      "clean_investment_momentum": {
+        "historical": 0.15,
+        "current": 0.25,
+        "trajectory": 0.1,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:deu-clean"]
+      },
+      "supply_chain_climate_leakage": {
+        "historical": -0.1,
+        "current": -0.15,
+        "trajectory": -0.02,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:deu-supply-chain"]
+      }
+    },
+    "IDN": {
+      "forest_and_land_change": {
+        "historical": -0.25,
+        "current": -0.25,
+        "trajectory": -0.03,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:idn-forest"]
+      },
+      "coastal_exposure": {
+        "historical": -0.2,
+        "current": -0.25,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:idn-coastal"]
+      },
+      "disaster_extremes": {
+        "historical": -0.15,
+        "current": -0.2,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:idn-disasters"]
+      },
+      "clean_investment_momentum": {
+        "historical": 0.05,
+        "current": 0.1,
+        "trajectory": 0.1,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:idn-clean"]
+      },
+      "fossil_lock_in": {
+        "historical": -0.2,
+        "current": -0.2,
+        "trajectory": -0.02,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:idn-fossil"]
+      },
+      "exported_pollution_footprint": {
+        "historical": -0.1,
+        "current": -0.15,
+        "trajectory": -0.03,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:idn-exported-pollution"]
+      }
+    },
+    "SAU": {
+      "green_budget_priority": {
+        "historical": -0.1,
+        "current": -0.1,
+        "trajectory": 0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:sau-budget"]
+      },
+      "fossil_lock_in": {
+        "historical": -0.45,
+        "current": -0.45,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:sau-fossil"]
+      },
+      "industrial_expansion_pressure": {
+        "historical": -0.2,
+        "current": -0.25,
+        "trajectory": -0.03,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:sau-industry"]
+      },
+      "clean_investment_momentum": {
+        "historical": 0.0,
+        "current": 0.1,
+        "trajectory": 0.1,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:sau-clean"]
+      },
+      "water_and_ocean_stress": {
+        "historical": -0.2,
+        "current": -0.25,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:sau-water"]
+      }
+    },
+    "IRN": {
+      "governance_stability": {
+        "historical": 0.0,
+        "current": -0.1,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:irn-governance"]
+      },
+      "conflict_pressure": {
+        "historical": -0.15,
+        "current": -0.25,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:irn-conflict"]
+      },
+      "climate_diplomacy": {
+        "historical": -0.1,
+        "current": -0.2,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:irn-diplomacy"]
+      },
+      "policy_predictability": {
+        "historical": -0.15,
+        "current": -0.25,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:irn-policy"]
+      },
+      "fossil_lock_in": {
+        "historical": -0.35,
+        "current": -0.4,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:irn-fossil"]
+      },
+      "water_and_ocean_stress": {
+        "historical": -0.25,
+        "current": -0.3,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:irn-water"]
+      },
+      "shared_basin_dependency": {
+        "historical": -0.15,
+        "current": -0.2,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:irn-basin"]
+      }
+    },
+    "KOR": {
+      "legislative_momentum": {
+        "historical": 0.05,
+        "current": 0.1,
+        "trajectory": 0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:kor-policy"]
+      },
+      "clean_investment_momentum": {
+        "historical": 0.1,
+        "current": 0.15,
+        "trajectory": 0.08,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:kor-clean"]
+      },
+      "industrial_expansion_pressure": {
+        "historical": -0.1,
+        "current": -0.15,
+        "trajectory": -0.02,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:kor-industry"]
+      },
+      "imported_emissions_exposure": {
+        "historical": -0.1,
+        "current": -0.15,
+        "trajectory": -0.03,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:kor-imports"]
+      },
+      "supply_chain_climate_leakage": {
+        "historical": -0.15,
+        "current": -0.2,
+        "trajectory": -0.03,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:kor-supply-chain"]
+      }
+    },
+    "BGD": {
+      "adaptation_spending": {
+        "historical": 0.0,
+        "current": 0.15,
+        "trajectory": 0.1,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:bgd-adaptation"]
+      },
+      "coastal_exposure": {
+        "historical": -0.3,
+        "current": -0.35,
+        "trajectory": -0.08,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:bgd-coastal"]
+      },
+      "mobility_and_displacement": {
+        "historical": -0.2,
+        "current": -0.3,
+        "trajectory": -0.08,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:bgd-mobility"]
+      },
+      "disaster_extremes": {
+        "historical": -0.25,
+        "current": -0.35,
+        "trajectory": -0.08,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:bgd-disasters"]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": -0.15,
+        "current": -0.2,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:bgd-warming"]
+      },
+      "shared_basin_dependency": {
+        "historical": -0.15,
+        "current": -0.2,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:bgd-basin"]
+      }
+    },
+    "PAK": {
+      "governance_stability": {
+        "historical": 0.0,
+        "current": -0.05,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:pak-governance"]
+      },
+      "conflict_pressure": {
+        "historical": -0.1,
+        "current": -0.15,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:pak-conflict"]
+      },
+      "water_and_ocean_stress": {
+        "historical": -0.25,
+        "current": -0.35,
+        "trajectory": -0.08,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:pak-water"]
+      },
+      "disaster_extremes": {
+        "historical": -0.25,
+        "current": -0.35,
+        "trajectory": -0.08,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:pak-disasters"]
+      },
+      "mobility_and_displacement": {
+        "historical": -0.15,
+        "current": -0.25,
+        "trajectory": -0.08,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:pak-mobility"]
+      },
+      "shared_basin_dependency": {
+        "historical": -0.2,
+        "current": -0.25,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:pak-basin"]
+      }
+    },
+    "PHL": {
+      "climate_diplomacy": {
+        "historical": 0.05,
+        "current": 0.1,
+        "trajectory": 0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:phl-diplomacy"]
+      },
+      "adaptation_spending": {
+        "historical": -0.05,
+        "current": 0.05,
+        "trajectory": 0.08,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:phl-adaptation"]
+      },
+      "disaster_extremes": {
+        "historical": -0.25,
+        "current": -0.35,
+        "trajectory": -0.08,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:phl-disasters"]
+      },
+      "coastal_exposure": {
+        "historical": -0.25,
+        "current": -0.3,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:phl-coastal"]
+      },
+      "mobility_and_displacement": {
+        "historical": -0.15,
+        "current": -0.25,
+        "trajectory": -0.08,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:phl-mobility"]
+      }
+    },
+    "NGA": {
+      "governance_stability": {
+        "historical": 0.0,
+        "current": -0.1,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:nga-governance"]
+      },
+      "conflict_pressure": {
+        "historical": -0.15,
+        "current": -0.25,
+        "trajectory": -0.08,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:nga-conflict"]
+      },
+      "fossil_lock_in": {
+        "historical": -0.2,
+        "current": -0.25,
+        "trajectory": -0.03,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:nga-fossil"]
+      },
+      "water_and_ocean_stress": {
+        "historical": -0.2,
+        "current": -0.25,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:nga-water"]
+      },
+      "forest_and_land_change": {
+        "historical": -0.1,
+        "current": -0.15,
+        "trajectory": -0.03,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:nga-land"]
+      },
+      "mobility_and_displacement": {
+        "historical": -0.1,
+        "current": -0.2,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:nga-mobility"]
+      },
+      "exported_pollution_footprint": {
+        "historical": -0.1,
+        "current": -0.15,
+        "trajectory": -0.03,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:nga-exported-pollution"]
+      }
+    },
+    "VNM": {
+      "clean_investment_momentum": {
+        "historical": 0.05,
+        "current": 0.15,
+        "trajectory": 0.1,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:vnm-clean"]
+      },
+      "industrial_expansion_pressure": {
+        "historical": -0.15,
+        "current": -0.2,
+        "trajectory": -0.03,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:vnm-industry"]
+      },
+      "coastal_exposure": {
+        "historical": -0.2,
+        "current": -0.25,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:vnm-coastal"]
+      },
+      "disaster_extremes": {
+        "historical": -0.15,
+        "current": -0.2,
+        "trajectory": -0.05,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:vnm-disasters"]
+      },
+      "forest_and_land_change": {
+        "historical": -0.05,
+        "current": -0.1,
+        "trajectory": -0.02,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:vnm-land"]
+      },
+      "supply_chain_climate_leakage": {
+        "historical": -0.1,
+        "current": -0.15,
+        "trajectory": -0.03,
+        "note": "Illustrative seed override.",
+        "evidence_refs": ["placeholder:vnm-supply-chain"]
+      }
+    }
+  }
+}
+

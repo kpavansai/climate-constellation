@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: climate-constellation
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+

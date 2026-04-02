@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Climate Constellation Dashboard</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="backdrop"></div>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <p class="eyebrow">Local Agent Dashboard</p>
+          <h1>Climate Constellation</h1>
+          <p class="intro">
+            A browser view over the parallel political, policy, economic, environmental,
+            geographical, and transboundary agents.
+          </p>
+        </div>
+
+        <div class="control-card">
+          <label class="control-label" for="country-search">Country Search</label>
+          <input id="country-search" type="search" placeholder="Find a country">
+
+          <div class="quick-actions">
+            <button id="select-all" type="button">All</button>
+            <button id="select-emitters" type="button">Emitters</button>
+            <button id="select-vulnerable" type="button">Vulnerable</button>
+            <button id="clear-selection" type="button">Clear</button>
+          </div>
+
+          <div class="country-meta">
+            <span id="selection-count">0 selected</span>
+            <button id="run-analysis" type="button" class="primary-button">Run Analysis</button>
+          </div>
+
+          <div id="country-list" class="country-list"></div>
+        </div>
+
+        <div class="control-card note-card">
+          <p class="note-title">What this is</p>
+          <p>
+            The current dashboard runs on a placeholder seed dataset so the full orchestration
+            can be explored locally. Validation badges will improve as real evidence is connected.
+          </p>
+        </div>
+      </aside>
+
+      <main class="content">
+        <section class="hero-card">
+          <p class="eyebrow">Multifactor Climate Intelligence</p>
+          <h2>Climate change is not a single event. It is a system of forces moving together.</h2>
+          <p class="hero-copy">
+            Compare how governance, laws, budget choices, ecosystems, geography, and cross-border
+            effects combine into country-level climate direction.
+          </p>
+          <div class="hero-legend">
+            <span><strong>Positive score</strong> means more climate-supportive conditions.</span>
+            <span><strong>Negative score</strong> means more climate pressure or vulnerability.</span>
+          </div>
+        </section>
+
+        <section class="scenario-card">
+          <div class="scenario-card-head">
+            <div>
+              <p class="eyebrow">Scenario Reasoner</p>
+              <h3>What changes when one factor moves?</h3>
+            </div>
+            <p class="status-text">
+              Prompt or manually shift a factor to see system-wide propagation.
+            </p>
+          </div>
+
+          <div class="scenario-composer">
+            <label class="control-label" for="scenario-prompt">Prompt Scenario</label>
+            <textarea
+              id="scenario-prompt"
+              rows="4"
+              placeholder="What happens if political instability rises in India, how does it affect Bangladesh, and what does it do to global temperature pressure?"
+            ></textarea>
+            <div class="scenario-actions">
+              <button id="run-prompt-scenario" type="button" class="primary-button">Run Prompt Scenario</button>
+              <button id="reset-scenario" type="button">Reset Scenario</button>
+            </div>
+          </div>
+
+          <div class="manual-grid">
+            <label class="control-label manual-field" for="scenario-source">
+              Source Country
+              <select id="scenario-source"></select>
+            </label>
+            <label class="control-label manual-field" for="scenario-focus">
+              Local Lens
+              <select id="scenario-focus"></select>
+            </label>
+            <label class="control-label manual-field" for="scenario-factor">
+              Factor
+              <select id="scenario-factor"></select>
+            </label>
+            <label class="control-label manual-field" for="scenario-signal">
+              Indicator
+              <select id="scenario-signal"></select>
+            </label>
+            <label class="control-label manual-field" for="scenario-delta">
+              Manual Shift
+              <input id="scenario-delta" type="range" min="-0.60" max="0.60" step="0.05" value="-0.25">
+            </label>
+            <div class="manual-field slider-field">
+              <span class="control-label">Scenario Delta</span>
+              <div class="slider-value-wrap">
+                <strong id="scenario-delta-value">-0.25</strong>
+                <button id="run-manual-scenario" type="button">Apply Manual Shift</button>
+              </div>
+            </div>
+          </div>
+
+          <p id="scenario-status" class="status-text">
+            Try a prompt scenario or move one factor manually to see how the rest of the system responds.
+          </p>
+        </section>
+
+        <section id="scenario-results" class="scenario-results"></section>
+        <section id="summary-grid" class="summary-grid"></section>
+        <section id="linkage-grid" class="linkage-grid"></section>
+
+        <section class="section-header">
+          <div>
+            <p class="eyebrow">Results</p>
+            <h3>Country Outlooks</h3>
+          </div>
+          <p id="status-text" class="status-text">Loading dashboard data...</p>
+        </section>
+
+        <section id="report-grid" class="report-grid"></section>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

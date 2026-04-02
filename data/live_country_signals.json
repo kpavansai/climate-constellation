@@ -1,0 +1,3243 @@
+{
+  "metadata": {
+    "mode": "hybrid-live-domestic",
+    "generated_at": "2026-03-15T19:01:57.960106+00:00",
+    "sources": [
+      "Agency for Natural Resources and Energy",
+      "Agora Energiewende",
+      "BMWK",
+      "Badan Pusat Statistik",
+      "Bangladesh Bureau of Statistics",
+      "Bangladesh Water Development Board",
+      "CEEW industrial emissions dataset",
+      "CSE Climate India 2025",
+      "Central Electricity Authority",
+      "Centre for Science and Environment",
+      "Council on Energy, Environment and Water",
+      "Department of Energy Philippines",
+      "Department of Environment and Natural Resources",
+      "Department of Environment of Iran",
+      "Energy Foundation China",
+      "Federal Ministry of Environment Nigeria",
+      "Federal Ministry of Power Nigeria",
+      "Federal State Statistics Service",
+      "Federal Statistical Office of Germany",
+      "Forest Survey of India",
+      "General Authority for Statistics",
+      "General Statistics Office of Vietnam",
+      "Government of India",
+      "Green Innovation and Development Centre",
+      "ICCCAD",
+      "IESR",
+      "India Budget Portal",
+      "India Open Government Data",
+      "Institute for Global Environmental Strategies",
+      "Institute for International Energy Studies",
+      "KAPSARC",
+      "Korea Environment Institute",
+      "MNRE official pages",
+      "Manila Observatory",
+      "Ministry of Climate Change and Environmental Coordination",
+      "Ministry of Ecology and Environment of China",
+      "Ministry of Energy and Mineral Resources of Indonesia",
+      "Ministry of Energy of Iran",
+      "Ministry of Energy of Saudi Arabia",
+      "Ministry of Energy of the Russian Federation",
+      "Ministry of Environment and Forestry of Indonesia",
+      "Ministry of Environment of the Republic of Korea",
+      "Ministry of Environment, Forest and Climate Change Bangladesh",
+      "Ministry of Environment, Forests and Climate Change budget workbook",
+      "Ministry of Environment, Water and Agriculture",
+      "Ministry of Industry and Trade Vietnam",
+      "Ministry of Natural Resources and Environment Vietnam",
+      "Ministry of Natural Resources and Environment of the Russian Federation",
+      "Ministry of New and Renewable Energy",
+      "Ministry of New and Renewable Energy budget workbook",
+      "Ministry of Trade, Industry and Energy",
+      "Ministry of the Environment Japan",
+      "NASA POWER API",
+      "NDRRMC",
+      "National Bureau of Statistics Nigeria",
+      "National Bureau of Statistics of China",
+      "National Energy Administration of China",
+      "National Oceanic and Atmospheric Administration",
+      "Nigeria Climate Innovation Center",
+      "Open Government Data Platform India",
+      "Pakistan Bureau of Statistics",
+      "Philippine Statistics Authority",
+      "Power Division Bangladesh",
+      "Power Division Pakistan",
+      "RMI",
+      "Skolkovo Energy Centre",
+      "Statistical Center of Iran",
+      "Statistics Bureau of Japan",
+      "Statistics Korea",
+      "Sustainable Development Policy Institute",
+      "TERI solar potential report",
+      "The Energy and Resources Institute",
+      "U.S. Energy Information Administration",
+      "UNHCR Population API",
+      "Umweltbundesamt",
+      "United States Environmental Protection Agency",
+      "World Bank Indicators API"
+    ],
+    "coverage_note": "This live layer enriches the dashboard with verified official data where stable APIs exist. Signals without stable live coverage continue to fall back to the seed dataset.",
+    "country_status": {
+      "CHN": {
+        "signals_produced": 19,
+        "errors": [
+          "National Energy Administration of China unavailable: Command '['curl', '-L', '--max-time', '35', '-A', 'climate-constellation-dashboard/0.2', 'https://english.nea.gov.cn/']' returned non-zero exit status 6."
+        ],
+        "used_sources": {
+          "world_bank": true,
+          "nasa_power": true,
+          "unhcr": true
+        },
+        "domestic_sources": [
+          "Ministry of Ecology and Environment of China",
+          "National Energy Administration of China",
+          "National Bureau of Statistics of China",
+          "Energy Foundation China"
+        ]
+      },
+      "RUS": {
+        "signals_produced": 18,
+        "errors": [
+          "Ministry of Natural Resources and Environment of the Russian Federation unavailable: Command '['curl', '-L', '--max-time', '35', '-A', 'climate-constellation-dashboard/0.2', 'https://eng.mnr.gov.ru/']' returned non-zero exit status 6.",
+          "Federal State Statistics Service unavailable: Command '['curl', '-L', '--max-time', '35', '-A', 'climate-constellation-dashboard/0.2', 'https://rosstat.gov.ru/']' returned non-zero exit status 60."
+        ],
+        "used_sources": {
+          "world_bank": true,
+          "nasa_power": true,
+          "unhcr": true
+        },
+        "domestic_sources": [
+          "Ministry of Natural Resources and Environment of the Russian Federation",
+          "Ministry of Energy of the Russian Federation",
+          "Federal State Statistics Service",
+          "Skolkovo Energy Centre"
+        ]
+      },
+      "USA": {
+        "signals_produced": 19,
+        "errors": [],
+        "used_sources": {
+          "world_bank": true,
+          "nasa_power": true,
+          "unhcr": true
+        },
+        "domestic_sources": [
+          "United States Environmental Protection Agency",
+          "U.S. Energy Information Administration",
+          "National Oceanic and Atmospheric Administration",
+          "RMI"
+        ]
+      },
+      "IND": {
+        "signals_produced": 21,
+        "errors": [],
+        "used_sources": {
+          "world_bank": true,
+          "nasa_power": true,
+          "unhcr": true
+        },
+        "domestic_sources": [
+          "Open Government Data Platform India",
+          "Government of India",
+          "Forest Survey of India",
+          "Central Electricity Authority",
+          "Ministry of New and Renewable Energy",
+          "Council on Energy, Environment and Water",
+          "Centre for Science and Environment",
+          "The Energy and Resources Institute",
+          "CEEW industrial emissions dataset",
+          "CSE Climate India 2025",
+          "India Budget Portal",
+          "India Open Government Data",
+          "MNRE official pages",
+          "Ministry of Environment, Forests and Climate Change budget workbook",
+          "Ministry of New and Renewable Energy budget workbook",
+          "TERI solar potential report"
+        ]
+      },
+      "IDN": {
+        "signals_produced": 20,
+        "errors": [],
+        "used_sources": {
+          "world_bank": true,
+          "nasa_power": true,
+          "unhcr": true
+        },
+        "domestic_sources": [
+          "Ministry of Environment and Forestry of Indonesia",
+          "Ministry of Energy and Mineral Resources of Indonesia",
+          "Badan Pusat Statistik",
+          "IESR"
+        ]
+      },
+      "DEU": {
+        "signals_produced": 19,
+        "errors": [],
+        "used_sources": {
+          "world_bank": true,
+          "nasa_power": true,
+          "unhcr": true
+        },
+        "domestic_sources": [
+          "Umweltbundesamt",
+          "BMWK",
+          "Federal Statistical Office of Germany",
+          "Agora Energiewende"
+        ]
+      },
+      "KOR": {
+        "signals_produced": 20,
+        "errors": [],
+        "used_sources": {
+          "world_bank": true,
+          "nasa_power": true,
+          "unhcr": true
+        },
+        "domestic_sources": [
+          "Ministry of Environment of the Republic of Korea",
+          "Ministry of Trade, Industry and Energy",
+          "Statistics Korea",
+          "Korea Environment Institute"
+        ]
+      },
+      "JPN": {
+        "signals_produced": 19,
+        "errors": [
+          "Agency for Natural Resources and Energy unavailable: Command '['curl', '-L', '--max-time', '35', '-A', 'climate-constellation-dashboard/0.2', 'https://www.enecho.meti.go.jp/en/']' returned non-zero exit status 28."
+        ],
+        "used_sources": {
+          "world_bank": true,
+          "nasa_power": true,
+          "unhcr": true
+        },
+        "domestic_sources": [
+          "Ministry of the Environment Japan",
+          "Agency for Natural Resources and Energy",
+          "Statistics Bureau of Japan",
+          "Institute for Global Environmental Strategies"
+        ]
+      },
+      "BGD": {
+        "signals_produced": 22,
+        "errors": [],
+        "used_sources": {
+          "world_bank": true,
+          "nasa_power": true,
+          "unhcr": true
+        },
+        "domestic_sources": [
+          "Ministry of Environment, Forest and Climate Change Bangladesh",
+          "Power Division Bangladesh",
+          "Bangladesh Bureau of Statistics",
+          "Bangladesh Water Development Board",
+          "ICCCAD"
+        ]
+      },
+      "SAU": {
+        "signals_produced": 19,
+        "errors": [
+          "Ministry of Energy of Saudi Arabia unavailable: Command '['curl', '-L', '--max-time', '35', '-A', 'climate-constellation-dashboard/0.2', 'https://www.energy.gov.sa/en/']' returned non-zero exit status 28."
+        ],
+        "used_sources": {
+          "world_bank": true,
+          "nasa_power": true,
+          "unhcr": true
+        },
+        "domestic_sources": [
+          "Ministry of Environment, Water and Agriculture",
+          "Ministry of Energy of Saudi Arabia",
+          "General Authority for Statistics",
+          "KAPSARC"
+        ]
+      },
+      "NGA": {
+        "signals_produced": 20,
+        "errors": [
+          "Nigeria Climate Innovation Center unavailable: Command '['curl', '-L', '--max-time', '35', '-A', 'climate-constellation-dashboard/0.2', 'https://www.ncic.org.ng/']' returned non-zero exit status 6."
+        ],
+        "used_sources": {
+          "world_bank": true,
+          "nasa_power": true,
+          "unhcr": true
+        },
+        "domestic_sources": [
+          "Federal Ministry of Environment Nigeria",
+          "Federal Ministry of Power Nigeria",
+          "National Bureau of Statistics Nigeria",
+          "Nigeria Climate Innovation Center"
+        ]
+      },
+      "PHL": {
+        "signals_produced": 20,
+        "errors": [],
+        "used_sources": {
+          "world_bank": true,
+          "nasa_power": true,
+          "unhcr": true
+        },
+        "domestic_sources": [
+          "Department of Environment and Natural Resources",
+          "Department of Energy Philippines",
+          "Philippine Statistics Authority",
+          "NDRRMC",
+          "Manila Observatory"
+        ]
+      },
+      "IRN": {
+        "signals_produced": 16,
+        "errors": [
+          "Department of Environment of Iran unavailable: Command '['curl', '-L', '--max-time', '35', '-A', 'climate-constellation-dashboard/0.2', 'https://www.doe.ir/Portal/home/']' returned non-zero exit status 6.",
+          "Ministry of Energy of Iran unavailable: Command '['curl', '-L', '--max-time', '35', '-A', 'climate-constellation-dashboard/0.2', 'https://en.moe.gov.ir/']' returned non-zero exit status 6.",
+          "Statistical Center of Iran unavailable: Command '['curl', '-L', '--max-time', '35', '-A', 'climate-constellation-dashboard/0.2', 'https://www.amar.org.ir/english']' returned non-zero exit status 6.",
+          "Institute for International Energy Studies unavailable: Command '['curl', '-L', '--max-time', '35', '-A', 'climate-constellation-dashboard/0.2', 'https://www.iies.org/en']' returned non-zero exit status 6."
+        ],
+        "used_sources": {
+          "world_bank": true,
+          "nasa_power": true,
+          "unhcr": true
+        },
+        "domestic_sources": [
+          "Department of Environment of Iran",
+          "Ministry of Energy of Iran",
+          "Statistical Center of Iran",
+          "Institute for International Energy Studies"
+        ]
+      },
+      "VNM": {
+        "signals_produced": 17,
+        "errors": [
+          "Ministry of Natural Resources and Environment Vietnam unavailable: Command '['curl', '-L', '--max-time', '35', '-A', 'climate-constellation-dashboard/0.2', 'https://monre.gov.vn/']' returned non-zero exit status 60.",
+          "General Statistics Office of Vietnam unavailable: Command '['curl', '-L', '--max-time', '35', '-A', 'climate-constellation-dashboard/0.2', 'https://www.gso.gov.vn/en/']' returned non-zero exit status 28.",
+          "Green Innovation and Development Centre unavailable: Command '['curl', '-L', '--max-time', '35', '-A', 'climate-constellation-dashboard/0.2', 'https://greenidvietnam.org.vn/']' returned non-zero exit status 6."
+        ],
+        "used_sources": {
+          "world_bank": true,
+          "nasa_power": true,
+          "unhcr": true
+        },
+        "domestic_sources": [
+          "Ministry of Natural Resources and Environment Vietnam",
+          "Ministry of Industry and Trade Vietnam",
+          "General Statistics Office of Vietnam",
+          "Green Innovation and Development Centre"
+        ]
+      },
+      "PAK": {
+        "signals_produced": 19,
+        "errors": [
+          "Ministry of Climate Change and Environmental Coordination unavailable: Command '['curl', '-L', '--max-time', '35', '-A', 'climate-constellation-dashboard/0.2', 'https://mocc.gov.pk/']' returned non-zero exit status 28.",
+          "Power Division Pakistan unavailable: Command '['curl', '-L', '--max-time', '35', '-A', 'climate-constellation-dashboard/0.2', 'https://power.gov.pk/']' returned non-zero exit status 28."
+        ],
+        "used_sources": {
+          "world_bank": true,
+          "nasa_power": true,
+          "unhcr": true
+        },
+        "domestic_sources": [
+          "Ministry of Climate Change and Environmental Coordination",
+          "Power Division Pakistan",
+          "Pakistan Bureau of Statistics",
+          "Sustainable Development Policy Institute"
+        ]
+      }
+    }
+  },
+  "countries": {
+    "CHN": {
+      "governance_stability": {
+        "historical": -0.199,
+        "current": -0.1974,
+        "trajectory": -0.0598,
+        "note": "World Bank political stability estimate. Latest WGI political stability estimate: -0.51",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/CHN/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "administrative_capacity": {
+        "historical": 0.0256,
+        "current": 0.2642,
+        "trajectory": 0.0394,
+        "note": "World Bank government effectiveness estimate. Latest WGI government effectiveness estimate: 0.68",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/CHN/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_continuity": {
+        "historical": -0.0349,
+        "current": 0.0583,
+        "trajectory": -0.0051,
+        "note": "World Bank governance and regulatory quality proxy for policy continuity. Recent policy continuity score: 0.06",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/CHN/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/CHN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_predictability": {
+        "historical": -0.1472,
+        "current": -0.1725,
+        "trajectory": -0.0547,
+        "note": "World Bank stability and regulatory quality proxy for policy predictability. Recent policy predictability score: -0.17",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/CHN/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/CHN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "implementation_delivery": {
+        "historical": 0.2346,
+        "current": 0.4087,
+        "trajectory": 0.0576,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2025, 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://english.mee.gov.cn/",
+          "https://www.stats.gov.cn/english/",
+          "https://api.worldbank.org/v2/country/CHN/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/CHN/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "enforcement_quality": {
+        "historical": -0.1633,
+        "current": -0.0786,
+        "trajectory": 0.0071,
+        "note": "World Bank regulatory quality and rule-of-law proxy for enforcement quality. Recent enforcement score: -0.08",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/CHN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/CHN/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "clean_investment_momentum": {
+        "historical": -0.1588,
+        "current": -0.1544,
+        "trajectory": 0.0572,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2024. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.efchina.org/En",
+          "https://api.worldbank.org/v2/country/CHN/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "forest_and_land_change": {
+        "historical": -0.411,
+        "current": -0.3191,
+        "trajectory": 0.0172,
+        "note": "World Bank forest area share of land area. Latest forest area share: 24.03%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/CHN/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "urban_land_pressure": {
+        "historical": -0.539,
+        "current": 0.7693,
+        "trajectory": 0.6266,
+        "note": "World Bank urban population growth rate. Latest urban growth rate: 0.43%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/CHN/indicator/SP.URB.GROW?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "watershed_dependence": {
+        "historical": -0.2404,
+        "current": -0.2575,
+        "trajectory": -0.0017,
+        "note": "World Bank renewable internal freshwater resources per capita. Latest freshwater per capita: 1991.89",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/CHN/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "mobility_and_displacement": {
+        "historical": 0.1855,
+        "current": 0.1197,
+        "trajectory": -0.0041,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 334532.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=CHN&cf_type=ISO"
+        ]
+      },
+      "conflict_pressure": {
+        "historical": 0.1855,
+        "current": 0.1197,
+        "trajectory": -0.0041,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 334532.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=CHN&cf_type=ISO"
+        ]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": 0.8644,
+        "current": 0.5071,
+        "trajectory": -0.1906,
+        "note": "NASA POWER temperature anomaly relative to the country's 2005-2009 baseline. Recent temperature anomaly: 0.93 C",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=116.4074&latitude=39.9042&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "water_and_ocean_stress": {
+        "historical": 0.0884,
+        "current": -0.554,
+        "trajectory": -0.6813,
+        "note": "World Bank freshwater availability blended with NASA precipitation volatility. Lower water availability and higher precipitation volatility reduce this score.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/CHN/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=116.4074&latitude=39.9042&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "disaster_extremes": {
+        "historical": 0.656,
+        "current": -0.1069,
+        "trajectory": -0.3391,
+        "note": "NASA heat anomaly and precipitation volatility proxy for disaster extremes. Higher heat anomalies and more volatile precipitation reduce this score.",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=116.4074&latitude=39.9042&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "environmental_governance": {
+        "historical": 0.0986,
+        "current": 0.177,
+        "trajectory": 0.0485,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2025. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://english.mee.gov.cn/",
+          "https://api.worldbank.org/v2/country/CHN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/CHN/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/CHN/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "legislative_momentum": {
+        "historical": 0.7437,
+        "current": 0.7937,
+        "trajectory": 0.111,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2024, 2025.",
+        "evidence_refs": [
+          "https://english.mee.gov.cn/",
+          "https://www.efchina.org/En"
+        ]
+      },
+      "green_budget_priority": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://www.stats.gov.cn/english/"
+        ]
+      },
+      "sectoral_alignment": {
+        "historical": 0.5287,
+        "current": 0.5687,
+        "trajectory": 0.0685,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2024.",
+        "evidence_refs": [
+          "https://www.efchina.org/En"
+        ]
+      }
+    },
+    "RUS": {
+      "governance_stability": {
+        "historical": -0.3808,
+        "current": -0.3798,
+        "trajectory": -0.1455,
+        "note": "World Bank political stability estimate. Latest WGI political stability estimate: -1.13",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/RUS/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "administrative_capacity": {
+        "historical": -0.1857,
+        "current": -0.2159,
+        "trajectory": -0.1905,
+        "note": "World Bank government effectiveness estimate. Latest WGI government effectiveness estimate: -0.71",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/RUS/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_continuity": {
+        "historical": -0.1491,
+        "current": -0.295,
+        "trajectory": -0.1808,
+        "note": "World Bank governance and regulatory quality proxy for policy continuity. Recent policy continuity score: -0.37",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/RUS/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/RUS/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_predictability": {
+        "historical": -0.2466,
+        "current": -0.377,
+        "trajectory": -0.1583,
+        "note": "World Bank stability and regulatory quality proxy for policy predictability. Recent policy predictability score: -0.45",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/RUS/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/RUS/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "implementation_delivery": {
+        "historical": -0.1845,
+        "current": -0.2119,
+        "trajectory": -0.1041,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around undated pages. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://minenergo.gov.ru/",
+          "https://api.worldbank.org/v2/country/RUS/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/RUS/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "enforcement_quality": {
+        "historical": -0.2473,
+        "current": -0.4051,
+        "trajectory": -0.143,
+        "note": "World Bank regulatory quality and rule-of-law proxy for enforcement quality. Recent enforcement score: -0.46",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/RUS/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/RUS/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "clean_investment_momentum": {
+        "historical": -0.5086,
+        "current": -0.4961,
+        "trajectory": 0.0065,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://minenergo.gov.ru/",
+          "https://energy.skolkovo.ru/en/",
+          "https://api.worldbank.org/v2/country/RUS/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "forest_and_land_change": {
+        "historical": 0.4189,
+        "current": 0.4224,
+        "trajectory": 0.0,
+        "note": "World Bank forest area share of land area. Latest forest area share: 49.78%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/RUS/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "urban_land_pressure": {
+        "historical": 0.9819,
+        "current": 1.0,
+        "trajectory": 0.0211,
+        "note": "World Bank urban population growth rate. Latest urban growth rate: -0.03%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/RUS/indicator/SP.URB.GROW?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "watershed_dependence": {
+        "historical": 0.4168,
+        "current": 0.4138,
+        "trajectory": 0.0011,
+        "note": "World Bank renewable internal freshwater resources per capita. Latest freshwater per capita: 29895.26",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/RUS/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "mobility_and_displacement": {
+        "historical": 0.2741,
+        "current": 0.2007,
+        "trajectory": -0.121,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 224136.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=RUS&cf_type=ISO"
+        ]
+      },
+      "conflict_pressure": {
+        "historical": 0.2741,
+        "current": 0.2007,
+        "trajectory": -0.121,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 224136.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=RUS&cf_type=ISO"
+        ]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": 0.7921,
+        "current": 0.688,
+        "trajectory": 0.2615,
+        "note": "NASA POWER temperature anomaly relative to the country's 2005-2009 baseline. Recent temperature anomaly: 0.96 C",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=37.6173&latitude=55.7558&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "water_and_ocean_stress": {
+        "historical": 0.4694,
+        "current": 0.268,
+        "trajectory": -0.1421,
+        "note": "World Bank freshwater availability blended with NASA precipitation volatility. Lower water availability and higher precipitation volatility reduce this score.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/RUS/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=37.6173&latitude=55.7558&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "disaster_extremes": {
+        "historical": 0.5885,
+        "current": 0.9139,
+        "trajectory": 0.5318,
+        "note": "NASA heat anomaly and precipitation volatility proxy for disaster extremes. Higher heat anomalies and more volatile precipitation reduce this score.",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=37.6173&latitude=55.7558&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "environmental_governance": {
+        "historical": 0.0858,
+        "current": 0.0086,
+        "trajectory": -0.0715,
+        "note": "World Bank governance quality blended with forest-cover performance as an environmental-governance proxy. This live proxy combines governance quality with ecosystem stewardship.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/RUS/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/RUS/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/RUS/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "legislative_momentum": {
+        "historical": 0.47,
+        "current": 0.55,
+        "trajectory": 0.026,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://energy.skolkovo.ru/en/"
+        ]
+      },
+      "sectoral_alignment": {
+        "historical": 0.185,
+        "current": 0.225,
+        "trajectory": 0.006,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://minenergo.gov.ru/",
+          "https://energy.skolkovo.ru/en/"
+        ]
+      }
+    },
+    "USA": {
+      "governance_stability": {
+        "historical": 0.1468,
+        "current": 0.0032,
+        "trajectory": -0.0604,
+        "note": "World Bank political stability estimate. Latest WGI political stability estimate: 0.03",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/USA/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "administrative_capacity": {
+        "historical": 0.6291,
+        "current": 0.5027,
+        "trajectory": -0.066,
+        "note": "World Bank government effectiveness estimate. Latest WGI government effectiveness estimate: 1.22",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/USA/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_continuity": {
+        "historical": 0.6214,
+        "current": 0.5353,
+        "trajectory": -0.0281,
+        "note": "World Bank governance and regulatory quality proxy for policy continuity. Recent policy continuity score: 0.52",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/USA/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/USA/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_predictability": {
+        "historical": 0.3803,
+        "current": 0.2855,
+        "trajectory": -0.0253,
+        "note": "World Bank stability and regulatory quality proxy for policy predictability. Recent policy predictability score: 0.28",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/USA/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/USA/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "implementation_delivery": {
+        "historical": 0.5382,
+        "current": 0.4768,
+        "trajectory": -0.0121,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.epa.gov/climate-indicators",
+          "https://www.eia.gov/",
+          "https://www.climate.gov/",
+          "https://api.worldbank.org/v2/country/USA/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/USA/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "enforcement_quality": {
+        "historical": 0.625,
+        "current": 0.5563,
+        "trajectory": -0.0052,
+        "note": "World Bank regulatory quality and rule-of-law proxy for enforcement quality. Recent enforcement score: 0.54",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/USA/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/USA/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "clean_investment_momentum": {
+        "historical": -0.2349,
+        "current": -0.1163,
+        "trajectory": 0.0585,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.eia.gov/",
+          "https://rmi.org/",
+          "https://api.worldbank.org/v2/country/USA/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "forest_and_land_change": {
+        "historical": -0.0415,
+        "current": -0.0324,
+        "trajectory": 0.0,
+        "note": "World Bank forest area share of land area. Latest forest area share: 33.87%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/USA/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "urban_land_pressure": {
+        "historical": 0.5096,
+        "current": 0.6252,
+        "trajectory": -0.2652,
+        "note": "World Bank urban population growth rate. Latest urban growth rate: 1.04%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/USA/indicator/SP.URB.GROW?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "watershed_dependence": {
+        "historical": 0.1264,
+        "current": 0.1018,
+        "trajectory": -0.0031,
+        "note": "World Bank renewable internal freshwater resources per capita. Latest freshwater per capita: 8436.69",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/USA/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "mobility_and_displacement": {
+        "historical": 0.926,
+        "current": 0.9464,
+        "trajectory": -0.0518,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 6413.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=USA&cf_type=ISO"
+        ]
+      },
+      "conflict_pressure": {
+        "historical": 0.926,
+        "current": 0.9464,
+        "trajectory": -0.0518,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 6413.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=USA&cf_type=ISO"
+        ]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": 0.8544,
+        "current": 0.0729,
+        "trajectory": -0.3099,
+        "note": "NASA POWER temperature anomaly relative to the country's 2005-2009 baseline. Recent temperature anomaly: 1.61 C",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=-77.0369&latitude=38.9072&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "water_and_ocean_stress": {
+        "historical": 0.2427,
+        "current": 0.1422,
+        "trajectory": 0.099,
+        "note": "World Bank freshwater availability blended with NASA precipitation volatility. Lower water availability and higher precipitation volatility reduce this score.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/USA/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=-77.0369&latitude=38.9072&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "disaster_extremes": {
+        "historical": 0.5578,
+        "current": 0.2257,
+        "trajectory": -0.2717,
+        "note": "NASA heat anomaly and precipitation volatility proxy for disaster extremes. Higher heat anomalies and more volatile precipitation reduce this score.",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=-77.0369&latitude=38.9072&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "environmental_governance": {
+        "historical": 0.2115,
+        "current": 0.1922,
+        "trajectory": -0.0022,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around undated pages. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.epa.gov/climate-indicators",
+          "https://api.worldbank.org/v2/country/USA/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/USA/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/USA/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "legislative_momentum": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://rmi.org/"
+        ]
+      },
+      "adaptation_spending": {
+        "historical": 0.0,
+        "current": 0.0,
+        "trajectory": -0.014,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around undated pages.",
+        "evidence_refs": [
+          "https://www.climate.gov/"
+        ]
+      },
+      "sectoral_alignment": {
+        "historical": 0.8169,
+        "current": 0.8969,
+        "trajectory": 0.1072,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://www.eia.gov/",
+          "https://rmi.org/"
+        ]
+      }
+    },
+    "IND": {
+      "governance_stability": {
+        "historical": -0.4559,
+        "current": -0.2588,
+        "trajectory": 0.0926,
+        "note": "World Bank political stability estimate. Latest WGI political stability estimate: -0.64",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IND/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "administrative_capacity": {
+        "historical": -0.0056,
+        "current": 0.1459,
+        "trajectory": 0.0434,
+        "note": "World Bank government effectiveness estimate. Latest WGI government effectiveness estimate: 0.48",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IND/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_continuity": {
+        "historical": -0.0689,
+        "current": 0.0544,
+        "trajectory": 0.0368,
+        "note": "World Bank governance and regulatory quality proxy for policy continuity. Recent policy continuity score: 0.07",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IND/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IND/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_predictability": {
+        "historical": -0.294,
+        "current": -0.148,
+        "trajectory": 0.0614,
+        "note": "World Bank stability and regulatory quality proxy for policy predictability. Recent policy predictability score: -0.15",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IND/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IND/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "implementation_delivery": {
+        "historical": 0.3462,
+        "current": 0.419,
+        "trajectory": 0.0271,
+        "note": "Implementation delivery now uses domestic execution ratios from ministry budgets plus recency from OGD, MNRE, FSI, and CEA source updates. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.indiabudget.gov.in/",
+          "https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe28.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe71.xlsx",
+          "https://www.data.gov.in/resource/stateut-wise-details-renewable-energy-re-generation-country-2019-20-2023-24",
+          "https://sansad.in/rs/questions/questions-and-answers",
+          "https://ap.data.gov.in/resource/year-wise-details-increase-renewable-energy-installed-capacity-2021-22-2023-24",
+          "https://mnre.gov.in/en/annual-report-2024-25/",
+          "https://mnre.gov.in/en/renewable-energy/",
+          "https://mnre.gov.in/en/installed-capacity/",
+          "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2025/11/202511061627678782.pdf",
+          "https://www.fsi.nic.in/forest-report-2023",
+          "https://cea.nic.in/annual-report/?lang=en",
+          "https://www.ceew.in/data/industrial-energy-emissions-dashboard",
+          "https://api.worldbank.org/v2/country/IND/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IND/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "enforcement_quality": {
+        "historical": -0.0452,
+        "current": -0.0056,
+        "trajectory": 0.0365,
+        "note": "World Bank regulatory quality and rule-of-law proxy for enforcement quality. Recent enforcement score: 0.01",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IND/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IND/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "clean_investment_momentum": {
+        "historical": 0.2083,
+        "current": 0.5217,
+        "trajectory": 0.1814,
+        "note": "Domestic clean-investment momentum now uses MNRE programme budgets, OGD renewable datasets, and TERI\u2019s solar potential assessment. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.indiabudget.gov.in/",
+          "https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe28.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe71.xlsx",
+          "https://www.data.gov.in/resource/stateut-wise-details-renewable-energy-re-generation-country-2019-20-2023-24",
+          "https://www.data.gov.in/files/ogdpv2dms/s3fs-public/RS_Session_266_AU_940_B_ii.csv",
+          "https://ap.data.gov.in/resource/year-wise-details-increase-renewable-energy-installed-capacity-2021-22-2023-24",
+          "https://www.data.gov.in/files/ogdpv2dms/s3fs-public/RS_Session_267_AU_309_E_0.csv",
+          "https://mnre.gov.in/en/annual-report-2024-25/",
+          "https://mnre.gov.in/en/renewable-energy/",
+          "https://mnre.gov.in/en/installed-capacity/",
+          "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2025/11/202511061627678782.pdf",
+          "https://cea.nic.in/annual-report/?lang=en",
+          "https://www.teriin.org/press-release/teri-unveils-report-reassessing-indias-solar-potential-total-estimated-capacity",
+          "https://www.ceew.in/data/industrial-energy-emissions-dashboard",
+          "https://api.worldbank.org/v2/country/IND/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "forest_and_land_change": {
+        "historical": -0.2942,
+        "current": -0.0492,
+        "trajectory": 0.1404,
+        "note": "Forest and land signals now incorporate India\u2019s forest-related scheme budgets plus the latest Forest Survey of India report page and report links. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.indiabudget.gov.in/",
+          "https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe28.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe71.xlsx",
+          "https://www.fsi.nic.in/forest-report-2023",
+          "http://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-1_2023.pdf",
+          "http://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-2_2023.pdf",
+          "https://api.worldbank.org/v2/country/IND/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "urban_land_pressure": {
+        "historical": -0.198,
+        "current": 0.2227,
+        "trajectory": 0.0547,
+        "note": "World Bank urban population growth rate. Latest urban growth rate: 1.77%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IND/indicator/SP.URB.GROW?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "watershed_dependence": {
+        "historical": -0.3802,
+        "current": -0.423,
+        "trajectory": -0.0071,
+        "note": "World Bank renewable internal freshwater resources per capita. Latest freshwater per capita: 1014.44",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IND/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "mobility_and_displacement": {
+        "historical": 0.6166,
+        "current": 0.2303,
+        "trajectory": -0.1361,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 242491.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=IND&cf_type=ISO"
+        ]
+      },
+      "conflict_pressure": {
+        "historical": 0.6166,
+        "current": 0.2303,
+        "trajectory": -0.1361,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 242491.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=IND&cf_type=ISO"
+        ]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": 0.8272,
+        "current": 1.0,
+        "trajectory": 0.0,
+        "note": "NASA POWER temperature anomaly relative to the country's 2005-2009 baseline. Recent temperature anomaly: -0.22 C",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=77.2090&latitude=28.6139&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "water_and_ocean_stress": {
+        "historical": -0.0137,
+        "current": -0.2665,
+        "trajectory": -0.166,
+        "note": "World Bank freshwater availability blended with NASA precipitation volatility. Lower water availability and higher precipitation volatility reduce this score.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IND/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=77.2090&latitude=28.6139&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "disaster_extremes": {
+        "historical": 0.2294,
+        "current": -0.4021,
+        "trajectory": -0.0979,
+        "note": "CSE\u2019s Climate India 2025 assessment reports extreme weather on 99% of days in the first nine months of 2025, 4,064 lives lost, 9.47 million hectares of crops affected, and 99,533 houses damaged. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.cseindia.org/india-experienced-extreme-weather-events-on-99-per-cent-of-the-days-in-the-first-nine-months-of-2025-says-cse-and-down-to-earth-s-climate-india-2025-report-an-annual-assessment-of-extreme-weather-events-12940",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=77.2090&latitude=28.6139&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "environmental_governance": {
+        "historical": 0.0559,
+        "current": 0.1786,
+        "trajectory": 0.1131,
+        "note": "Domestic governance institutions such as FSI, CPCB, the National Green Tribunal, survey bodies, and forestry research institutes now supplement the global proxy. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.indiabudget.gov.in/",
+          "https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe28.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe71.xlsx",
+          "https://www.fsi.nic.in/forest-report-2023",
+          "http://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-1_2023.pdf",
+          "http://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-2_2023.pdf",
+          "https://www.cseindia.org/india-experienced-extreme-weather-events-on-99-per-cent-of-the-days-in-the-first-nine-months-of-2025-says-cse-and-down-to-earth-s-climate-india-2025-report-an-annual-assessment-of-extreme-weather-events-12940",
+          "https://api.worldbank.org/v2/country/IND/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IND/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IND/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "legislative_momentum": {
+        "historical": 0.5417,
+        "current": 0.875,
+        "trajectory": -0.6905,
+        "note": "Policy momentum now reflects whether tracked climate and environment schemes persist or expand across the latest domestic budget cycle.",
+        "evidence_refs": [
+          "https://www.indiabudget.gov.in/",
+          "https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe28.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe71.xlsx",
+          "https://www.data.gov.in/resource/stateut-wise-details-renewable-energy-re-generation-country-2019-20-2023-24",
+          "https://ap.data.gov.in/resource/year-wise-details-increase-renewable-energy-installed-capacity-2021-22-2023-24",
+          "https://mnre.gov.in/en/annual-report-2024-25/",
+          "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2025/11/202511061627678782.pdf"
+        ]
+      },
+      "green_budget_priority": {
+        "historical": -0.3799,
+        "current": -0.0359,
+        "trajectory": 0.2505,
+        "note": "India Budget workbooks show the combined net allocation for the environment and MNRE ministries rising from 20846.35 crore in actual 2024-25 to 36674.13 crore in budget estimates 2026-27.",
+        "evidence_refs": [
+          "https://www.indiabudget.gov.in/",
+          "https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe28.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe71.xlsx"
+        ]
+      },
+      "adaptation_spending": {
+        "historical": -0.5024,
+        "current": 0.3551,
+        "trajectory": 0.1065,
+        "note": "Environment ministry adaptation and resilience lines cover coastal mission, pollution control, Green India, forest-fire prevention, ecosystem conservation, and wildlife habitats.",
+        "evidence_refs": [
+          "https://www.indiabudget.gov.in/",
+          "https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe28.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe71.xlsx"
+        ]
+      },
+      "sectoral_alignment": {
+        "historical": 0.9593,
+        "current": 0.801,
+        "trajectory": -0.0448,
+        "note": "Sectoral alignment now reflects how much of India\u2019s combined environment and energy-climate budget is landing in clean-energy, corridor, hydrogen, and bioenergy lines. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.indiabudget.gov.in/",
+          "https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe28.xlsx",
+          "https://www.indiabudget.gov.in/doc/eb/sbe71.xlsx",
+          "https://www.data.gov.in/resource/stateut-wise-details-renewable-energy-re-generation-country-2019-20-2023-24",
+          "https://ap.data.gov.in/resource/year-wise-details-increase-renewable-energy-installed-capacity-2021-22-2023-24",
+          "https://mnre.gov.in/en/renewable-energy/",
+          "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2025/11/202511061627678782.pdf",
+          "https://cea.nic.in/annual-report/?lang=en",
+          "https://www.ceew.in/data/industrial-energy-emissions-dashboard",
+          "https://www.teriin.org/press-release/teri-unveils-report-reassessing-indias-solar-potential-total-estimated-capacity"
+        ]
+      },
+      "industrial_expansion_pressure": {
+        "historical": -0.1627,
+        "current": 0.6917,
+        "trajectory": 0.3481,
+        "note": "The CEEW industrial energy and emissions workbook provides a domestic historical baseline of emissions intensity across states and sectors between 2005 and 2015.",
+        "evidence_refs": [
+          "https://www.ceew.in/data/industrial-energy-emissions-dashboard",
+          "https://www.ceew.in/sites/default/files/Industrial-Energy-Use-Emissions-Database-Final-25Jun19.xlsx"
+        ]
+      }
+    },
+    "IDN": {
+      "governance_stability": {
+        "historical": -0.4753,
+        "current": -0.1986,
+        "trajectory": 0.0036,
+        "note": "World Bank political stability estimate. Latest WGI political stability estimate: -0.40",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IDN/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "administrative_capacity": {
+        "historical": -0.1401,
+        "current": 0.1817,
+        "trajectory": 0.1021,
+        "note": "World Bank government effectiveness estimate. Latest WGI government effectiveness estimate: 0.58",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IDN/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_continuity": {
+        "historical": -0.1538,
+        "current": 0.1439,
+        "trajectory": 0.0892,
+        "note": "World Bank governance and regulatory quality proxy for policy continuity. Recent policy continuity score: 0.18",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IDN/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IDN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_predictability": {
+        "historical": -0.3214,
+        "current": -0.0463,
+        "trajectory": 0.0399,
+        "note": "World Bank stability and regulatory quality proxy for policy predictability. Recent policy predictability score: -0.02",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IDN/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IDN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "implementation_delivery": {
+        "historical": 0.0251,
+        "current": 0.2083,
+        "trajectory": 0.0715,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2034. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.esdm.go.id/en",
+          "https://www.bps.go.id/",
+          "https://api.worldbank.org/v2/country/IDN/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IDN/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "enforcement_quality": {
+        "historical": -0.2228,
+        "current": 0.0133,
+        "trajectory": 0.0669,
+        "note": "World Bank regulatory quality and rule-of-law proxy for enforcement quality. Recent enforcement score: 0.03",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IDN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IDN/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "clean_investment_momentum": {
+        "historical": 0.3505,
+        "current": -0.0454,
+        "trajectory": -0.0855,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026, 2034. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.esdm.go.id/en",
+          "https://iesr.or.id/en",
+          "https://api.worldbank.org/v2/country/IDN/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "forest_and_land_change": {
+        "historical": 0.524,
+        "current": 0.3726,
+        "trajectory": -0.0386,
+        "note": "World Bank forest area share of land area. Latest forest area share: 47.72%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IDN/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "urban_land_pressure": {
+        "historical": -0.2766,
+        "current": 0.1636,
+        "trajectory": 0.0037,
+        "note": "World Bank urban population growth rate. Latest urban growth rate: 1.90%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IDN/indicator/SP.URB.GROW?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "watershed_dependence": {
+        "historical": 0.103,
+        "current": 0.0645,
+        "trajectory": -0.0062,
+        "note": "World Bank renewable internal freshwater resources per capita. Latest freshwater per capita: 7239.88",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IDN/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "mobility_and_displacement": {
+        "historical": 0.6828,
+        "current": 0.5955,
+        "trajectory": -0.0674,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 28474.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=IDN&cf_type=ISO"
+        ]
+      },
+      "conflict_pressure": {
+        "historical": 0.6828,
+        "current": 0.5955,
+        "trajectory": -0.0674,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 28474.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=IDN&cf_type=ISO"
+        ]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": 0.9641,
+        "current": 0.5668,
+        "trajectory": -0.1637,
+        "note": "NASA POWER temperature anomaly relative to the country's 2005-2009 baseline. Recent temperature anomaly: 0.94 C",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=106.8456&latitude=-6.2088&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "water_and_ocean_stress": {
+        "historical": 0.3183,
+        "current": -0.1916,
+        "trajectory": -0.2865,
+        "note": "World Bank freshwater availability blended with NASA precipitation volatility. Lower water availability and higher precipitation volatility reduce this score.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IDN/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=106.8456&latitude=-6.2088&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "disaster_extremes": {
+        "historical": 0.7338,
+        "current": 0.4086,
+        "trajectory": 0.2033,
+        "note": "NASA heat anomaly and precipitation volatility proxy for disaster extremes. Higher heat anomalies and more volatile precipitation reduce this score.",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=106.8456&latitude=-6.2088&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "environmental_governance": {
+        "historical": 0.2668,
+        "current": 0.3223,
+        "trajectory": 0.0227,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2029. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.menlhk.go.id/",
+          "https://api.worldbank.org/v2/country/IDN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IDN/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IDN/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "legislative_momentum": {
+        "historical": 0.5263,
+        "current": 0.6063,
+        "trajectory": 0.0385,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2029.",
+        "evidence_refs": [
+          "https://www.menlhk.go.id/"
+        ]
+      },
+      "green_budget_priority": {
+        "historical": 0.0,
+        "current": 0.0,
+        "trajectory": -0.014,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around undated pages.",
+        "evidence_refs": [
+          "https://www.bps.go.id/"
+        ]
+      },
+      "adaptation_spending": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://iesr.or.id/en"
+        ]
+      },
+      "sectoral_alignment": {
+        "historical": 0.37,
+        "current": 0.45,
+        "trajectory": 0.026,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026, 2034.",
+        "evidence_refs": [
+          "https://www.esdm.go.id/en",
+          "https://iesr.or.id/en"
+        ]
+      }
+    },
+    "DEU": {
+      "governance_stability": {
+        "historical": 0.3771,
+        "current": 0.2588,
+        "trajectory": 0.0226,
+        "note": "World Bank political stability estimate. Latest WGI political stability estimate: 0.59",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/DEU/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "administrative_capacity": {
+        "historical": 0.6294,
+        "current": 0.5018,
+        "trajectory": -0.0758,
+        "note": "World Bank government effectiveness estimate. Latest WGI government effectiveness estimate: 1.19",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/DEU/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_continuity": {
+        "historical": 0.6229,
+        "current": 0.5579,
+        "trajectory": -0.0676,
+        "note": "World Bank governance and regulatory quality proxy for policy continuity. Recent policy continuity score: 0.53",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/DEU/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/DEU/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_predictability": {
+        "historical": 0.4968,
+        "current": 0.4364,
+        "trajectory": -0.0183,
+        "note": "World Bank stability and regulatory quality proxy for policy predictability. Recent policy predictability score: 0.41",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/DEU/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/DEU/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "implementation_delivery": {
+        "historical": 0.7491,
+        "current": 0.7148,
+        "trajectory": -0.0263,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026, 2030. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.umweltbundesamt.de/en",
+          "https://www.destatis.de/EN/Home/_node.html",
+          "https://api.worldbank.org/v2/country/DEU/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/DEU/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "enforcement_quality": {
+        "historical": 0.6506,
+        "current": 0.6173,
+        "trajectory": -0.0322,
+        "note": "World Bank regulatory quality and rule-of-law proxy for enforcement quality. Recent enforcement score: 0.60",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/DEU/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/DEU/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "clean_investment_momentum": {
+        "historical": -0.1231,
+        "current": 0.0842,
+        "trajectory": 0.0564,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2027, 2030. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.bmwk.de/Navigation/EN/Home/home.html",
+          "https://www.agora-energiewende.org/",
+          "https://api.worldbank.org/v2/country/DEU/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "forest_and_land_change": {
+        "historical": -0.0665,
+        "current": -0.0662,
+        "trajectory": -0.0,
+        "note": "World Bank forest area share of land area. Latest forest area share: 32.68%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/DEU/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "urban_land_pressure": {
+        "historical": 1.0,
+        "current": 0.8727,
+        "trajectory": 0.0137,
+        "note": "World Bank urban population growth rate. Latest urban growth rate: 0.42%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/DEU/indicator/SP.URB.GROW?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "watershed_dependence": {
+        "historical": -0.3632,
+        "current": -0.3661,
+        "trajectory": -0.0009,
+        "note": "World Bank renewable internal freshwater resources per capita. Latest freshwater per capita: 1286.40",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/DEU/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "mobility_and_displacement": {
+        "historical": 1.0,
+        "current": 1.0,
+        "trajectory": 0.0,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 1201.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=DEU&cf_type=ISO"
+        ]
+      },
+      "conflict_pressure": {
+        "historical": 1.0,
+        "current": 1.0,
+        "trajectory": 0.0,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 1201.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=DEU&cf_type=ISO"
+        ]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": 0.888,
+        "current": -0.1577,
+        "trajectory": -0.5081,
+        "note": "NASA POWER temperature anomaly relative to the country's 2005-2009 baseline. Recent temperature anomaly: 1.83 C",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=13.4050&latitude=52.5200&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "water_and_ocean_stress": {
+        "historical": -0.0262,
+        "current": -0.055,
+        "trajectory": 0.3655,
+        "note": "World Bank freshwater availability blended with NASA precipitation volatility. Lower water availability and higher precipitation volatility reduce this score.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/DEU/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=13.4050&latitude=52.5200&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "disaster_extremes": {
+        "historical": 0.5891,
+        "current": -0.0492,
+        "trajectory": -0.3796,
+        "note": "NASA heat anomaly and precipitation volatility proxy for disaster extremes. Higher heat anomalies and more volatile precipitation reduce this score.",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=13.4050&latitude=52.5200&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "environmental_governance": {
+        "historical": 0.5119,
+        "current": 0.5291,
+        "trajectory": -0.0105,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2030. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.umweltbundesamt.de/en",
+          "https://api.worldbank.org/v2/country/DEU/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/DEU/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/DEU/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "legislative_momentum": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2027, 2030.",
+        "evidence_refs": [
+          "https://www.umweltbundesamt.de/en",
+          "https://www.bmwk.de/Navigation/EN/Home/home.html",
+          "https://www.agora-energiewende.org/"
+        ]
+      },
+      "green_budget_priority": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://www.destatis.de/EN/Home/_node.html"
+        ]
+      },
+      "sectoral_alignment": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2027, 2030.",
+        "evidence_refs": [
+          "https://www.bmwk.de/Navigation/EN/Home/home.html",
+          "https://www.agora-energiewende.org/"
+        ]
+      }
+    },
+    "KOR": {
+      "governance_stability": {
+        "historical": 0.1845,
+        "current": 0.2425,
+        "trajectory": 0.0034,
+        "note": "World Bank political stability estimate. Latest WGI political stability estimate: 0.61",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/KOR/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "administrative_capacity": {
+        "historical": 0.4104,
+        "current": 0.5493,
+        "trajectory": 0.0375,
+        "note": "World Bank government effectiveness estimate. Latest WGI government effectiveness estimate: 1.40",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/KOR/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_continuity": {
+        "historical": 0.3661,
+        "current": 0.4986,
+        "trajectory": 0.0309,
+        "note": "World Bank governance and regulatory quality proxy for policy continuity. Recent policy continuity score: 0.51",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/KOR/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/KOR/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_predictability": {
+        "historical": 0.2531,
+        "current": 0.3453,
+        "trajectory": 0.0138,
+        "note": "World Bank stability and regulatory quality proxy for policy predictability. Recent policy predictability score: 0.35",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/KOR/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/KOR/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "implementation_delivery": {
+        "historical": 0.577,
+        "current": 0.6803,
+        "trajectory": 0.0122,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://eng.me.go.kr/eng/web/main.do",
+          "https://kostat.go.kr/portal/eng/index.action",
+          "https://api.worldbank.org/v2/country/KOR/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/KOR/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "enforcement_quality": {
+        "historical": 0.348,
+        "current": 0.4575,
+        "trajectory": 0.0121,
+        "note": "World Bank regulatory quality and rule-of-law proxy for enforcement quality. Recent enforcement score: 0.47",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/KOR/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/KOR/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "clean_investment_momentum": {
+        "historical": -0.3059,
+        "current": -0.2249,
+        "trajectory": 0.013,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://english.motie.go.kr/",
+          "https://www.kei.re.kr/eng/",
+          "https://api.worldbank.org/v2/country/KOR/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "forest_and_land_change": {
+        "historical": 0.8903,
+        "current": 0.8346,
+        "trajectory": -0.0093,
+        "note": "World Bank forest area share of land area. Latest forest area share: 64.11%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/KOR/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "urban_land_pressure": {
+        "historical": 0.6869,
+        "current": 0.9765,
+        "trajectory": 0.0112,
+        "note": "World Bank urban population growth rate. Latest urban growth rate: 0.08%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/KOR/indicator/SP.URB.GROW?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "watershed_dependence": {
+        "historical": -0.3577,
+        "current": -0.3726,
+        "trajectory": -0.0009,
+        "note": "World Bank renewable internal freshwater resources per capita. Latest freshwater per capita: 1255.02",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/KOR/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "mobility_and_displacement": {
+        "historical": 1.0,
+        "current": 1.0,
+        "trajectory": 0.0,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 1231.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=KOR&cf_type=ISO"
+        ]
+      },
+      "conflict_pressure": {
+        "historical": 1.0,
+        "current": 1.0,
+        "trajectory": 0.0,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 1231.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=KOR&cf_type=ISO"
+        ]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": 0.8839,
+        "current": 0.0069,
+        "trajectory": -0.2248,
+        "note": "NASA POWER temperature anomaly relative to the country's 2005-2009 baseline. Recent temperature anomaly: 2.03 C",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=126.9780&latitude=37.5665&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "water_and_ocean_stress": {
+        "historical": 0.1489,
+        "current": -0.3309,
+        "trajectory": -0.1554,
+        "note": "World Bank freshwater availability blended with NASA precipitation volatility. Lower water availability and higher precipitation volatility reduce this score.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/KOR/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=126.9780&latitude=37.5665&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "disaster_extremes": {
+        "historical": 0.7599,
+        "current": 0.0265,
+        "trajectory": 0.1307,
+        "note": "NASA heat anomaly and precipitation volatility proxy for disaster extremes. Higher heat anomalies and more volatile precipitation reduce this score.",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=126.9780&latitude=37.5665&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "environmental_governance": {
+        "historical": 0.7244,
+        "current": 0.7699,
+        "trajectory": 0.0009,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://eng.me.go.kr/eng/web/main.do",
+          "https://www.kei.re.kr/eng/",
+          "https://api.worldbank.org/v2/country/KOR/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/KOR/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/KOR/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "legislative_momentum": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://eng.me.go.kr/eng/web/main.do",
+          "https://english.motie.go.kr/"
+        ]
+      },
+      "green_budget_priority": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://kostat.go.kr/portal/eng/index.action"
+        ]
+      },
+      "adaptation_spending": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://www.kei.re.kr/eng/"
+        ]
+      },
+      "sectoral_alignment": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://english.motie.go.kr/"
+        ]
+      }
+    },
+    "JPN": {
+      "governance_stability": {
+        "historical": 0.4044,
+        "current": 0.3999,
+        "trajectory": -0.0112,
+        "note": "World Bank political stability estimate. Latest WGI political stability estimate: 0.95",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/JPN/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "administrative_capacity": {
+        "historical": 0.5771,
+        "current": 0.6149,
+        "trajectory": -0.016,
+        "note": "World Bank government effectiveness estimate. Latest WGI government effectiveness estimate: 1.63",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/JPN/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_continuity": {
+        "historical": 0.5236,
+        "current": 0.5927,
+        "trajectory": 0.0108,
+        "note": "World Bank governance and regulatory quality proxy for policy continuity. Recent policy continuity score: 0.62",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/JPN/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/JPN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_predictability": {
+        "historical": 0.4373,
+        "current": 0.4851,
+        "trajectory": 0.0132,
+        "note": "World Bank stability and regulatory quality proxy for policy predictability. Recent policy predictability score: 0.48",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/JPN/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/JPN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "implementation_delivery": {
+        "historical": 0.6578,
+        "current": 0.7266,
+        "trajectory": 0.0263,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2025, 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.env.go.jp/en/",
+          "https://www.stat.go.jp/english/",
+          "https://api.worldbank.org/v2/country/JPN/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/JPN/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "enforcement_quality": {
+        "historical": 0.4947,
+        "current": 0.5941,
+        "trajectory": 0.0303,
+        "note": "World Bank regulatory quality and rule-of-law proxy for enforcement quality. Recent enforcement score: 0.60",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/JPN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/JPN/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "clean_investment_momentum": {
+        "historical": -0.5564,
+        "current": -0.4687,
+        "trajectory": 0.0276,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around undated pages. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.iges.or.jp/en",
+          "https://api.worldbank.org/v2/country/JPN/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "forest_and_land_change": {
+        "historical": 0.9549,
+        "current": 0.9544,
+        "trajectory": -0.0001,
+        "note": "World Bank forest area share of land area. Latest forest area share: 68.40%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/JPN/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "urban_land_pressure": {
+        "historical": 0.3949,
+        "current": 1.0,
+        "trajectory": 0.0,
+        "note": "World Bank urban population growth rate. Latest urban growth rate: -0.32%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/JPN/indicator/SP.URB.GROW?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "watershed_dependence": {
+        "historical": -0.1278,
+        "current": -0.1233,
+        "trajectory": 0.0022,
+        "note": "World Bank renewable internal freshwater resources per capita. Latest freshwater per capita: 3436.56",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/JPN/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "mobility_and_displacement": {
+        "historical": 1.0,
+        "current": 1.0,
+        "trajectory": 0.0,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 220.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=JPN&cf_type=ISO"
+        ]
+      },
+      "conflict_pressure": {
+        "historical": 1.0,
+        "current": 1.0,
+        "trajectory": 0.0,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 220.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=JPN&cf_type=ISO"
+        ]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": 0.9371,
+        "current": -0.0454,
+        "trajectory": -0.4135,
+        "note": "NASA POWER temperature anomaly relative to the country's 2005-2009 baseline. Recent temperature anomaly: 1.78 C",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=139.6503&latitude=35.6762&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "water_and_ocean_stress": {
+        "historical": 0.1788,
+        "current": 0.0933,
+        "trajectory": -0.1597,
+        "note": "World Bank freshwater availability blended with NASA precipitation volatility. Lower water availability and higher precipitation volatility reduce this score.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/JPN/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=139.6503&latitude=35.6762&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "disaster_extremes": {
+        "historical": 0.6808,
+        "current": 0.1504,
+        "trajectory": -0.2244,
+        "note": "NASA heat anomaly and precipitation volatility proxy for disaster extremes. Higher heat anomalies and more volatile precipitation reduce this score.",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=139.6503&latitude=35.6762&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "environmental_governance": {
+        "historical": 0.7564,
+        "current": 0.8095,
+        "trajectory": 0.0504,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2025. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.env.go.jp/en/",
+          "https://api.worldbank.org/v2/country/JPN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/JPN/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/JPN/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "legislative_momentum": {
+        "historical": 0.4012,
+        "current": 0.4313,
+        "trajectory": 0.051,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2025.",
+        "evidence_refs": [
+          "https://www.env.go.jp/en/",
+          "https://www.iges.or.jp/en"
+        ]
+      },
+      "green_budget_priority": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://www.stat.go.jp/english/"
+        ]
+      },
+      "adaptation_spending": {
+        "historical": 0.0,
+        "current": 0.0,
+        "trajectory": -0.014,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around undated pages.",
+        "evidence_refs": [
+          "https://www.iges.or.jp/en"
+        ]
+      }
+    },
+    "BGD": {
+      "governance_stability": {
+        "historical": -0.6375,
+        "current": -0.3989,
+        "trajectory": -0.0216,
+        "note": "World Bank political stability estimate. Latest WGI political stability estimate: -0.91",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/BGD/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "administrative_capacity": {
+        "historical": -0.3205,
+        "current": -0.2819,
+        "trajectory": 0.0242,
+        "note": "World Bank government effectiveness estimate. Latest WGI government effectiveness estimate: -0.70",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/BGD/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_continuity": {
+        "historical": -0.3531,
+        "current": -0.3201,
+        "trajectory": 0.0124,
+        "note": "World Bank governance and regulatory quality proxy for policy continuity. Recent policy continuity score: -0.32",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/BGD/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/BGD/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_predictability": {
+        "historical": -0.5116,
+        "current": -0.3787,
+        "trajectory": -0.0105,
+        "note": "World Bank stability and regulatory quality proxy for policy predictability. Recent policy predictability score: -0.36",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/BGD/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/BGD/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "implementation_delivery": {
+        "historical": 0.0766,
+        "current": 0.1281,
+        "trajectory": 0.0324,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2025, 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://powerdivision.gov.bd/",
+          "https://bbs.gov.bd/",
+          "https://www.bwdb.gov.bd/",
+          "https://www.icccad.net/",
+          "https://api.worldbank.org/v2/country/BGD/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/BGD/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "enforcement_quality": {
+        "historical": -0.3629,
+        "current": -0.2945,
+        "trajectory": 0.0088,
+        "note": "World Bank regulatory quality and rule-of-law proxy for enforcement quality. Recent enforcement score: -0.28",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/BGD/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/BGD/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "clean_investment_momentum": {
+        "historical": 0.2386,
+        "current": -0.0549,
+        "trajectory": -0.041,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around undated pages. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://powerdivision.gov.bd/",
+          "https://api.worldbank.org/v2/country/BGD/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "forest_and_land_change": {
+        "historical": -0.5834,
+        "current": -0.5865,
+        "trajectory": 0.0001,
+        "note": "World Bank forest area share of land area. Latest forest area share: 14.49%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/BGD/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "urban_land_pressure": {
+        "historical": -0.265,
+        "current": -0.1042,
+        "trajectory": -0.3123,
+        "note": "World Bank urban population growth rate. Latest urban growth rate: 2.82%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/BGD/indicator/SP.URB.GROW?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "watershed_dependence": {
+        "historical": -0.5135,
+        "current": -0.5449,
+        "trajectory": -0.0064,
+        "note": "World Bank renewable internal freshwater resources per capita. Latest freshwater per capita: 619.89",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/BGD/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "mobility_and_displacement": {
+        "historical": 0.2506,
+        "current": -0.0348,
+        "trajectory": -0.0751,
+        "note": "Bangladesh vulnerability overlay built from domestic climate, delta, water, and adaptation pages. This layer is meant to sharpen coastal, migration, and shared-basin sensitivity. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://moefcc.gov.bd/",
+          "https://powerdivision.gov.bd/",
+          "https://bbs.gov.bd/",
+          "https://www.bwdb.gov.bd/",
+          "https://www.icccad.net/",
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=BGD&cf_type=ISO"
+        ]
+      },
+      "conflict_pressure": {
+        "historical": 0.6275,
+        "current": 0.0291,
+        "trajectory": -0.141,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 681340.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=BGD&cf_type=ISO"
+        ]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": 0.9123,
+        "current": 0.9202,
+        "trajectory": -0.0513,
+        "note": "NASA POWER temperature anomaly relative to the country's 2005-2009 baseline. Recent temperature anomaly: -0.08 C",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=90.4125&latitude=23.8103&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "water_and_ocean_stress": {
+        "historical": -0.0827,
+        "current": -0.2102,
+        "trajectory": 0.1649,
+        "note": "Bangladesh vulnerability overlay built from domestic climate, delta, water, and adaptation pages. This layer is meant to sharpen coastal, migration, and shared-basin sensitivity. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://moefcc.gov.bd/",
+          "https://powerdivision.gov.bd/",
+          "https://bbs.gov.bd/",
+          "https://www.bwdb.gov.bd/",
+          "https://www.icccad.net/",
+          "https://api.worldbank.org/v2/country/BGD/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=90.4125&latitude=23.8103&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "disaster_extremes": {
+        "historical": 0.2606,
+        "current": 0.1004,
+        "trajectory": 0.0246,
+        "note": "Bangladesh vulnerability overlay built from domestic climate, delta, water, and adaptation pages. This layer is meant to sharpen coastal, migration, and shared-basin sensitivity. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://moefcc.gov.bd/",
+          "https://powerdivision.gov.bd/",
+          "https://bbs.gov.bd/",
+          "https://www.bwdb.gov.bd/",
+          "https://www.icccad.net/",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=90.4125&latitude=23.8103&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "environmental_governance": {
+        "historical": 0.2592,
+        "current": 0.3192,
+        "trajectory": 0.0602,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://moefcc.gov.bd/",
+          "https://www.icccad.net/",
+          "https://api.worldbank.org/v2/country/BGD/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/BGD/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/BGD/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "legislative_momentum": {
+        "historical": 0.695,
+        "current": 0.775,
+        "trajectory": 0.076,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://moefcc.gov.bd/"
+        ]
+      },
+      "green_budget_priority": {
+        "historical": 0.4838,
+        "current": 0.5438,
+        "trajectory": 0.0535,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2025. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://bbs.gov.bd/"
+        ]
+      },
+      "adaptation_spending": {
+        "historical": 0.5675,
+        "current": 0.6208,
+        "trajectory": 0.071,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://moefcc.gov.bd/",
+          "https://www.bwdb.gov.bd/",
+          "https://www.icccad.net/"
+        ]
+      },
+      "sectoral_alignment": {
+        "historical": 0.0,
+        "current": 0.0,
+        "trajectory": -0.014,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around undated pages. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://powerdivision.gov.bd/"
+        ]
+      },
+      "coastal_exposure": {
+        "historical": -0.0037,
+        "current": 0.0238,
+        "trajectory": 0.0047,
+        "note": "Bangladesh vulnerability overlay built from domestic climate, delta, water, and adaptation pages. This layer is meant to sharpen coastal, migration, and shared-basin sensitivity.",
+        "evidence_refs": [
+          "https://moefcc.gov.bd/",
+          "https://powerdivision.gov.bd/",
+          "https://bbs.gov.bd/",
+          "https://www.bwdb.gov.bd/",
+          "https://www.icccad.net/"
+        ]
+      },
+      "shared_basin_dependency": {
+        "historical": -0.02,
+        "current": 0.0075,
+        "trajectory": 0.0,
+        "note": "Bangladesh vulnerability overlay built from domestic climate, delta, water, and adaptation pages. This layer is meant to sharpen coastal, migration, and shared-basin sensitivity.",
+        "evidence_refs": [
+          "https://moefcc.gov.bd/",
+          "https://powerdivision.gov.bd/",
+          "https://bbs.gov.bd/",
+          "https://www.bwdb.gov.bd/",
+          "https://www.icccad.net/"
+        ]
+      }
+    },
+    "SAU": {
+      "governance_stability": {
+        "historical": -0.1648,
+        "current": -0.1549,
+        "trajectory": 0.1032,
+        "note": "World Bank political stability estimate. Latest WGI political stability estimate: -0.21",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/SAU/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "administrative_capacity": {
+        "historical": -0.0758,
+        "current": 0.2458,
+        "trajectory": 0.1593,
+        "note": "World Bank government effectiveness estimate. Latest WGI government effectiveness estimate: 0.80",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/SAU/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_continuity": {
+        "historical": -0.0234,
+        "current": 0.2069,
+        "trajectory": 0.1589,
+        "note": "World Bank governance and regulatory quality proxy for policy continuity. Recent policy continuity score: 0.26",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/SAU/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/SAU/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_predictability": {
+        "historical": -0.0679,
+        "current": 0.0065,
+        "trajectory": 0.1309,
+        "note": "World Bank stability and regulatory quality proxy for policy predictability. Recent policy predictability score: 0.06",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/SAU/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/SAU/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "implementation_delivery": {
+        "historical": 0.3018,
+        "current": 0.4693,
+        "trajectory": 0.0705,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026, 2030. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.mewa.gov.sa/en/Pages/default.aspx",
+          "https://www.stats.gov.sa/en",
+          "https://api.worldbank.org/v2/country/SAU/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/SAU/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "enforcement_quality": {
+        "historical": 0.0213,
+        "current": 0.1446,
+        "trajectory": 0.1081,
+        "note": "World Bank regulatory quality and rule-of-law proxy for enforcement quality. Recent enforcement score: 0.19",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/SAU/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/SAU/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "clean_investment_momentum": {
+        "historical": -0.328,
+        "current": -0.2986,
+        "trajectory": 0.0014,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2030. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.kapsarc.org/",
+          "https://api.worldbank.org/v2/country/SAU/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "forest_and_land_change": {
+        "historical": -0.987,
+        "current": -0.987,
+        "trajectory": 0.0,
+        "note": "World Bank forest area share of land area. Latest forest area share: 0.45%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/SAU/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "urban_land_pressure": {
+        "historical": -0.9473,
+        "current": -1.0,
+        "trajectory": -1.0,
+        "note": "World Bank urban population growth rate. Latest urban growth rate: 4.82%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/SAU/indicator/SP.URB.GROW?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "watershed_dependence": {
+        "historical": -0.9818,
+        "current": -1.0,
+        "trajectory": 0.0,
+        "note": "World Bank renewable internal freshwater resources per capita. Latest freshwater per capita: 74.59",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/SAU/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "mobility_and_displacement": {
+        "historical": 1.0,
+        "current": 0.9527,
+        "trajectory": -0.0342,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 3891.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=SAU&cf_type=ISO"
+        ]
+      },
+      "conflict_pressure": {
+        "historical": 1.0,
+        "current": 0.9527,
+        "trajectory": -0.0342,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 3891.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=SAU&cf_type=ISO"
+        ]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": 0.9414,
+        "current": 0.4638,
+        "trajectory": -0.0564,
+        "note": "NASA POWER temperature anomaly relative to the country's 2005-2009 baseline. Recent temperature anomaly: 0.89 C",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=46.6753&latitude=24.7136&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "water_and_ocean_stress": {
+        "historical": -0.8628,
+        "current": -0.7643,
+        "trajectory": -0.3415,
+        "note": "World Bank freshwater availability blended with NASA precipitation volatility. Lower water availability and higher precipitation volatility reduce this score.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/SAU/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=46.6753&latitude=24.7136&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "disaster_extremes": {
+        "historical": 0.0677,
+        "current": -0.0935,
+        "trajectory": -0.4634,
+        "note": "NASA heat anomaly and precipitation volatility proxy for disaster extremes. Higher heat anomalies and more volatile precipitation reduce this score.",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=46.6753&latitude=24.7136&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "environmental_governance": {
+        "historical": 0.0081,
+        "current": 0.0762,
+        "trajectory": 0.0351,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.mewa.gov.sa/en/Pages/default.aspx",
+          "https://api.worldbank.org/v2/country/SAU/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/SAU/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/SAU/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "green_budget_priority": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2030.",
+        "evidence_refs": [
+          "https://www.stats.gov.sa/en"
+        ]
+      },
+      "adaptation_spending": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026, 2030.",
+        "evidence_refs": [
+          "https://www.mewa.gov.sa/en/Pages/default.aspx",
+          "https://www.kapsarc.org/"
+        ]
+      },
+      "sectoral_alignment": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2030.",
+        "evidence_refs": [
+          "https://www.kapsarc.org/"
+        ]
+      }
+    },
+    "NGA": {
+      "governance_stability": {
+        "historical": -0.7656,
+        "current": -0.7113,
+        "trajectory": 0.0784,
+        "note": "World Bank political stability estimate. Latest WGI political stability estimate: -1.77",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/NGA/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "administrative_capacity": {
+        "historical": -0.4068,
+        "current": -0.3889,
+        "trajectory": 0.0745,
+        "note": "World Bank government effectiveness estimate. Latest WGI government effectiveness estimate: -0.85",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/NGA/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_continuity": {
+        "historical": -0.3718,
+        "current": -0.3969,
+        "trajectory": 0.0243,
+        "note": "World Bank governance and regulatory quality proxy for policy continuity. Recent policy continuity score: -0.36",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/NGA/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/NGA/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_predictability": {
+        "historical": -0.5512,
+        "current": -0.5581,
+        "trajectory": 0.0263,
+        "note": "World Bank stability and regulatory quality proxy for policy predictability. Recent policy predictability score: -0.54",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/NGA/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/NGA/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "implementation_delivery": {
+        "historical": 0.042,
+        "current": 0.1078,
+        "trajectory": 0.0253,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://power.gov.ng/",
+          "https://nigerianstat.gov.ng/",
+          "https://api.worldbank.org/v2/country/NGA/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/NGA/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "enforcement_quality": {
+        "historical": -0.3959,
+        "current": -0.3806,
+        "trajectory": -0.0112,
+        "note": "World Bank regulatory quality and rule-of-law proxy for enforcement quality. Recent enforcement score: -0.36",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/NGA/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/NGA/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "clean_investment_momentum": {
+        "historical": 0.972,
+        "current": 1.0,
+        "trajectory": 0.0,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://power.gov.ng/",
+          "https://api.worldbank.org/v2/country/NGA/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "forest_and_land_change": {
+        "historical": -0.255,
+        "current": -0.3318,
+        "trajectory": -0.0154,
+        "note": "World Bank forest area share of land area. Latest forest area share: 23.21%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/NGA/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "urban_land_pressure": {
+        "historical": -0.9787,
+        "current": -0.5065,
+        "trajectory": 0.0474,
+        "note": "World Bank urban population growth rate. Latest urban growth rate: 3.36%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/NGA/indicator/SP.URB.GROW?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "watershed_dependence": {
+        "historical": -0.3378,
+        "current": -0.4258,
+        "trajectory": -0.016,
+        "note": "World Bank renewable internal freshwater resources per capita. Latest freshwater per capita: 990.36",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/NGA/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "mobility_and_displacement": {
+        "historical": 0.4001,
+        "current": -0.3711,
+        "trajectory": -0.0454,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 3987879.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=NGA&cf_type=ISO"
+        ]
+      },
+      "conflict_pressure": {
+        "historical": 0.4001,
+        "current": -0.3711,
+        "trajectory": -0.0454,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 3987879.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=NGA&cf_type=ISO"
+        ]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": 0.7499,
+        "current": 0.6839,
+        "trajectory": -0.1444,
+        "note": "NASA POWER temperature anomaly relative to the country's 2005-2009 baseline. Recent temperature anomaly: 0.86 C",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=7.3986&latitude=9.0765&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "water_and_ocean_stress": {
+        "historical": -0.2056,
+        "current": -0.222,
+        "trajectory": -0.2485,
+        "note": "World Bank freshwater availability blended with NASA precipitation volatility. Lower water availability and higher precipitation volatility reduce this score.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/NGA/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=7.3986&latitude=9.0765&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "disaster_extremes": {
+        "historical": 0.2422,
+        "current": 0.3081,
+        "trajectory": -0.4523,
+        "note": "NASA heat anomaly and precipitation volatility proxy for disaster extremes. Higher heat anomalies and more volatile precipitation reduce this score.",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=7.3986&latitude=9.0765&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "environmental_governance": {
+        "historical": 0.1105,
+        "current": 0.1185,
+        "trajectory": -0.0086,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://environment.gov.ng/",
+          "https://api.worldbank.org/v2/country/NGA/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/NGA/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/NGA/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "legislative_momentum": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://environment.gov.ng/"
+        ]
+      },
+      "green_budget_priority": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://nigerianstat.gov.ng/"
+        ]
+      },
+      "adaptation_spending": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://environment.gov.ng/"
+        ]
+      },
+      "sectoral_alignment": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://power.gov.ng/"
+        ]
+      }
+    },
+    "PHL": {
+      "governance_stability": {
+        "historical": -0.6344,
+        "current": -0.294,
+        "trajectory": 0.0797,
+        "note": "World Bank political stability estimate. Latest WGI political stability estimate: -0.57",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PHL/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "administrative_capacity": {
+        "historical": 0.0025,
+        "current": 0.0337,
+        "trajectory": 0.0084,
+        "note": "World Bank government effectiveness estimate. Latest WGI government effectiveness estimate: 0.15",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PHL/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_continuity": {
+        "historical": -0.0278,
+        "current": 0.0361,
+        "trajectory": 0.0073,
+        "note": "World Bank governance and regulatory quality proxy for policy continuity. Recent policy continuity score: 0.06",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PHL/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/PHL/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_predictability": {
+        "historical": -0.3463,
+        "current": -0.1277,
+        "trajectory": 0.043,
+        "note": "World Bank stability and regulatory quality proxy for policy predictability. Recent policy predictability score: -0.08",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PHL/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/PHL/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "implementation_delivery": {
+        "historical": 0.0208,
+        "current": 0.029,
+        "trajectory": 0.0182,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.doe.gov.ph/",
+          "https://psa.gov.ph/",
+          "https://ndrrmc.gov.ph/",
+          "https://www.observatory.ph/",
+          "https://api.worldbank.org/v2/country/PHL/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/PHL/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "enforcement_quality": {
+        "historical": -0.1222,
+        "current": -0.0876,
+        "trajectory": 0.0157,
+        "note": "World Bank regulatory quality and rule-of-law proxy for enforcement quality. Recent enforcement score: -0.05",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PHL/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/PHL/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "clean_investment_momentum": {
+        "historical": 0.065,
+        "current": -0.0434,
+        "trajectory": -0.0049,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around undated pages. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.doe.gov.ph/",
+          "https://api.worldbank.org/v2/country/PHL/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "forest_and_land_change": {
+        "historical": -0.3311,
+        "current": -0.3045,
+        "trajectory": 0.01,
+        "note": "World Bank forest area share of land area. Latest forest area share: 24.46%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PHL/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "urban_land_pressure": {
+        "historical": -0.5138,
+        "current": 0.375,
+        "trajectory": 0.2007,
+        "note": "World Bank urban population growth rate. Latest urban growth rate: 1.42%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PHL/indicator/SP.URB.GROW?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "watershed_dependence": {
+        "historical": -0.0167,
+        "current": -0.0702,
+        "trajectory": -0.008,
+        "note": "World Bank renewable internal freshwater resources per capita. Latest freshwater per capita: 4203.07",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PHL/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "mobility_and_displacement": {
+        "historical": 0.2185,
+        "current": 0.1241,
+        "trajectory": -0.0161,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 305191.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=PHL&cf_type=ISO"
+        ]
+      },
+      "conflict_pressure": {
+        "historical": 0.2185,
+        "current": 0.1241,
+        "trajectory": -0.0161,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 305191.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=PHL&cf_type=ISO"
+        ]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": 0.9183,
+        "current": 0.472,
+        "trajectory": -0.2115,
+        "note": "NASA POWER temperature anomaly relative to the country's 2005-2009 baseline. Recent temperature anomaly: 1.02 C",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=120.9842&latitude=14.5995&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "water_and_ocean_stress": {
+        "historical": 0.1811,
+        "current": -0.0175,
+        "trajectory": -0.0467,
+        "note": "World Bank freshwater availability blended with NASA precipitation volatility. Lower water availability and higher precipitation volatility reduce this score.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PHL/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=120.9842&latitude=14.5995&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "disaster_extremes": {
+        "historical": 0.6025,
+        "current": 0.5749,
+        "trajectory": 0.3104,
+        "note": "NASA heat anomaly and precipitation volatility proxy for disaster extremes. Higher heat anomalies and more volatile precipitation reduce this score.",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=120.9842&latitude=14.5995&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "environmental_governance": {
+        "historical": 0.0136,
+        "current": 0.0476,
+        "trajectory": 0.028,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://denr.gov.ph/",
+          "https://www.observatory.ph/",
+          "https://api.worldbank.org/v2/country/PHL/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/PHL/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/PHL/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "legislative_momentum": {
+        "historical": 0.0,
+        "current": 0.0,
+        "trajectory": -0.014,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around undated pages.",
+        "evidence_refs": [
+          "https://denr.gov.ph/"
+        ]
+      },
+      "green_budget_priority": {
+        "historical": 0.0,
+        "current": 0.0,
+        "trajectory": -0.014,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around undated pages.",
+        "evidence_refs": [
+          "https://psa.gov.ph/"
+        ]
+      },
+      "adaptation_spending": {
+        "historical": 0.46,
+        "current": 0.5,
+        "trajectory": 0.056,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://ndrrmc.gov.ph/",
+          "https://www.observatory.ph/"
+        ]
+      },
+      "sectoral_alignment": {
+        "historical": 0.0,
+        "current": 0.0,
+        "trajectory": -0.014,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around undated pages.",
+        "evidence_refs": [
+          "https://www.doe.gov.ph/"
+        ]
+      }
+    },
+    "IRN": {
+      "governance_stability": {
+        "historical": -0.4207,
+        "current": -0.6539,
+        "trajectory": -0.0202,
+        "note": "World Bank political stability estimate. Latest WGI political stability estimate: -1.69",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IRN/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "administrative_capacity": {
+        "historical": -0.2502,
+        "current": -0.3723,
+        "trajectory": -0.0929,
+        "note": "World Bank government effectiveness estimate. Latest WGI government effectiveness estimate: -1.02",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IRN/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_continuity": {
+        "historical": -0.4251,
+        "current": -0.5138,
+        "trajectory": -0.0858,
+        "note": "World Bank governance and regulatory quality proxy for policy continuity. Recent policy continuity score: -0.54",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IRN/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IRN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_predictability": {
+        "historical": -0.5104,
+        "current": -0.6545,
+        "trajectory": -0.0494,
+        "note": "World Bank stability and regulatory quality proxy for policy predictability. Recent policy predictability score: -0.68",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IRN/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IRN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "implementation_delivery": {
+        "historical": -0.3219,
+        "current": -0.3892,
+        "trajectory": -0.0914,
+        "note": "World Bank government effectiveness and rule of law proxy for implementation delivery. Recent implementation score: -0.42",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IRN/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IRN/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "enforcement_quality": {
+        "historical": -0.4969,
+        "current": -0.5306,
+        "trajectory": -0.0843,
+        "note": "World Bank regulatory quality and rule-of-law proxy for enforcement quality. Recent enforcement score: -0.55",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IRN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IRN/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "clean_investment_momentum": {
+        "historical": -0.9627,
+        "current": -0.9689,
+        "trajectory": -0.0022,
+        "note": "World Bank renewable energy consumption share. Latest renewable energy share: 0.90%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IRN/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "forest_and_land_change": {
+        "historical": -0.8196,
+        "current": -0.8102,
+        "trajectory": 0.0006,
+        "note": "World Bank forest area share of land area. Latest forest area share: 6.65%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IRN/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "urban_land_pressure": {
+        "historical": -0.106,
+        "current": 0.2887,
+        "trajectory": -0.0808,
+        "note": "World Bank urban population growth rate. Latest urban growth rate: 1.50%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IRN/indicator/SP.URB.GROW?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "watershed_dependence": {
+        "historical": -0.2928,
+        "current": -0.3362,
+        "trajectory": -0.0071,
+        "note": "World Bank renewable internal freshwater resources per capita. Latest freshwater per capita: 1435.37",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IRN/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "mobility_and_displacement": {
+        "historical": 0.3358,
+        "current": 0.1913,
+        "trajectory": 0.0044,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 219435.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=IRN&cf_type=ISO"
+        ]
+      },
+      "conflict_pressure": {
+        "historical": 0.3358,
+        "current": 0.1913,
+        "trajectory": 0.0044,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 219435.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=IRN&cf_type=ISO"
+        ]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": 0.8862,
+        "current": 0.1986,
+        "trajectory": -0.397,
+        "note": "NASA POWER temperature anomaly relative to the country's 2005-2009 baseline. Recent temperature anomaly: 0.85 C",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=51.3890&latitude=35.6892&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "water_and_ocean_stress": {
+        "historical": -0.1229,
+        "current": -0.1201,
+        "trajectory": 0.4045,
+        "note": "World Bank freshwater availability blended with NASA precipitation volatility. Lower water availability and higher precipitation volatility reduce this score.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IRN/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=51.3890&latitude=35.6892&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "disaster_extremes": {
+        "historical": 0.4472,
+        "current": 0.212,
+        "trajectory": 0.1661,
+        "note": "NASA heat anomaly and precipitation volatility proxy for disaster extremes. Higher heat anomalies and more volatile precipitation reduce this score.",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=51.3890&latitude=35.6892&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "environmental_governance": {
+        "historical": -0.6582,
+        "current": -0.6704,
+        "trajectory": -0.0418,
+        "note": "World Bank governance quality blended with forest-cover performance as an environmental-governance proxy. This live proxy combines governance quality with ecosystem stewardship.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/IRN/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IRN/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/IRN/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      }
+    },
+    "VNM": {
+      "governance_stability": {
+        "historical": 0.1262,
+        "current": -0.0267,
+        "trajectory": -0.0313,
+        "note": "World Bank political stability estimate. Latest WGI political stability estimate: -0.04",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/VNM/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "administrative_capacity": {
+        "historical": -0.0917,
+        "current": 0.0726,
+        "trajectory": 0.0446,
+        "note": "World Bank government effectiveness estimate. Latest WGI government effectiveness estimate: 0.13",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/VNM/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_continuity": {
+        "historical": -0.1684,
+        "current": -0.0448,
+        "trajectory": 0.0068,
+        "note": "World Bank governance and regulatory quality proxy for policy continuity. Recent policy continuity score: -0.05",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/VNM/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/VNM/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_predictability": {
+        "historical": -0.0594,
+        "current": -0.0945,
+        "trajectory": -0.0311,
+        "note": "World Bank stability and regulatory quality proxy for policy predictability. Recent policy predictability score: -0.08",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/VNM/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/VNM/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "implementation_delivery": {
+        "historical": 0.0743,
+        "current": 0.1981,
+        "trajectory": 0.0175,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2031. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://moit.gov.vn/",
+          "https://api.worldbank.org/v2/country/VNM/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/VNM/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "enforcement_quality": {
+        "historical": -0.2155,
+        "current": -0.1089,
+        "trajectory": -0.0249,
+        "note": "World Bank regulatory quality and rule-of-law proxy for enforcement quality. Recent enforcement score: -0.09",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/VNM/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/VNM/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "clean_investment_momentum": {
+        "historical": 0.3744,
+        "current": -0.0339,
+        "trajectory": -0.1058,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2031. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://moit.gov.vn/",
+          "https://api.worldbank.org/v2/country/VNM/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "forest_and_land_change": {
+        "historical": 0.1791,
+        "current": 0.3487,
+        "trajectory": 0.0208,
+        "note": "World Bank forest area share of land area. Latest forest area share: 47.45%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/VNM/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "urban_land_pressure": {
+        "historical": -0.5827,
+        "current": -0.0283,
+        "trajectory": 0.5205,
+        "note": "World Bank urban population growth rate. Latest urban growth rate: 1.57%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/VNM/indicator/SP.URB.GROW?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "watershed_dependence": {
+        "historical": -0.0669,
+        "current": -0.1083,
+        "trajectory": -0.0069,
+        "note": "World Bank renewable internal freshwater resources per capita. Latest freshwater per capita: 3605.71",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/VNM/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "mobility_and_displacement": {
+        "historical": 0.103,
+        "current": 0.5438,
+        "trajectory": 0.4387,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 42623.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=VNM&cf_type=ISO"
+        ]
+      },
+      "conflict_pressure": {
+        "historical": 0.103,
+        "current": 0.5438,
+        "trajectory": 0.4387,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 42623.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=VNM&cf_type=ISO"
+        ]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": 0.8647,
+        "current": 0.5947,
+        "trajectory": -0.1095,
+        "note": "NASA POWER temperature anomaly relative to the country's 2005-2009 baseline. Recent temperature anomaly: 0.89 C",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=105.8342&latitude=21.0278&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "water_and_ocean_stress": {
+        "historical": 0.1295,
+        "current": -0.3552,
+        "trajectory": -0.0171,
+        "note": "World Bank freshwater availability blended with NASA precipitation volatility. Lower water availability and higher precipitation volatility reduce this score.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/VNM/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=105.8342&latitude=21.0278&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "disaster_extremes": {
+        "historical": 0.5415,
+        "current": 0.2077,
+        "trajectory": -0.204,
+        "note": "NASA heat anomaly and precipitation volatility proxy for disaster extremes. Higher heat anomalies and more volatile precipitation reduce this score.",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=105.8342&latitude=21.0278&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "environmental_governance": {
+        "historical": -0.0182,
+        "current": 0.1199,
+        "trajectory": -0.0021,
+        "note": "World Bank governance quality blended with forest-cover performance as an environmental-governance proxy. This live proxy combines governance quality with ecosystem stewardship.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/VNM/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/VNM/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/VNM/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "sectoral_alignment": {
+        "historical": 0.37,
+        "current": 0.45,
+        "trajectory": 0.026,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2031.",
+        "evidence_refs": [
+          "https://moit.gov.vn/"
+        ]
+      }
+    },
+    "PAK": {
+      "governance_stability": {
+        "historical": -0.8967,
+        "current": -0.7315,
+        "trajectory": 0.1083,
+        "note": "World Bank political stability estimate. Latest WGI political stability estimate: -1.93",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PAK/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "administrative_capacity": {
+        "historical": -0.2305,
+        "current": -0.2188,
+        "trajectory": 0.042,
+        "note": "World Bank government effectiveness estimate. Latest WGI government effectiveness estimate: -0.58",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PAK/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_continuity": {
+        "historical": -0.2289,
+        "current": -0.2794,
+        "trajectory": -0.0076,
+        "note": "World Bank governance and regulatory quality proxy for policy continuity. Recent policy continuity score: -0.30",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PAK/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/PAK/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "policy_predictability": {
+        "historical": -0.562,
+        "current": -0.5357,
+        "trajectory": 0.0255,
+        "note": "World Bank stability and regulatory quality proxy for policy predictability. Recent policy predictability score: -0.57",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PAK/indicator/PV.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/PAK/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "implementation_delivery": {
+        "historical": 0.1315,
+        "current": 0.1839,
+        "trajectory": 0.009,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://www.pbs.gov.pk/",
+          "https://api.worldbank.org/v2/country/PAK/indicator/GE.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/PAK/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "enforcement_quality": {
+        "historical": -0.2915,
+        "current": -0.316,
+        "trajectory": -0.0356,
+        "note": "World Bank regulatory quality and rule-of-law proxy for enforcement quality. Recent enforcement score: -0.35",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PAK/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/PAK/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2"
+        ]
+      },
+      "clean_investment_momentum": {
+        "historical": 0.6813,
+        "current": 0.6404,
+        "trajectory": 0.0072,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026. Global baseline retained alongside domestic evidence.",
+        "evidence_refs": [
+          "https://sdpi.org/",
+          "https://api.worldbank.org/v2/country/PAK/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "forest_and_land_change": {
+        "historical": -0.8436,
+        "current": -0.865,
+        "trajectory": -0.0046,
+        "note": "World Bank forest area share of land area. Latest forest area share: 4.67%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PAK/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "urban_land_pressure": {
+        "historical": -0.3539,
+        "current": -0.1886,
+        "trajectory": 0.0791,
+        "note": "World Bank urban population growth rate. Latest urban growth rate: 2.42%",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PAK/indicator/SP.URB.GROW?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "watershed_dependence": {
+        "historical": -0.729,
+        "current": -0.7935,
+        "trajectory": -0.0132,
+        "note": "World Bank renewable internal freshwater resources per capita. Latest freshwater per capita: 225.69",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PAK/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "mobility_and_displacement": {
+        "historical": -0.0931,
+        "current": -0.1946,
+        "trajectory": -0.2109,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 1629006.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=PAK&cf_type=ISO"
+        ]
+      },
+      "conflict_pressure": {
+        "historical": -0.0931,
+        "current": -0.1946,
+        "trajectory": -0.2109,
+        "note": "UNHCR displaced and protected population totals by country of origin. Latest displaced population proxy: 1629006.00",
+        "evidence_refs": [
+          "https://api.unhcr.org/population/v1/population/?limit=200&yearFrom=2010&yearTo=2024&coo=PAK&cf_type=ISO"
+        ]
+      },
+      "warming_and_temperature_pressure": {
+        "historical": 0.8922,
+        "current": 1.0,
+        "trajectory": 0.0,
+        "note": "NASA POWER temperature anomaly relative to the country's 2005-2009 baseline. Recent temperature anomaly: -0.38 C",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=73.0479&latitude=33.6844&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "water_and_ocean_stress": {
+        "historical": -0.361,
+        "current": -0.8968,
+        "trajectory": -0.8276,
+        "note": "World Bank freshwater availability blended with NASA precipitation volatility. Lower water availability and higher precipitation volatility reduce this score.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PAK/indicator/ER.H2O.INTR.PC?format=json&per_page=400&date=2005%3A2025",
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=73.0479&latitude=33.6844&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "disaster_extremes": {
+        "historical": 0.4247,
+        "current": 0.0,
+        "trajectory": -0.2563,
+        "note": "NASA heat anomaly and precipitation volatility proxy for disaster extremes. Higher heat anomalies and more volatile precipitation reduce this score.",
+        "evidence_refs": [
+          "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MAX%2CPRECTOTCORR&community=SB&longitude=73.0479&latitude=33.6844&format=JSON&start=2005&end=2024"
+        ]
+      },
+      "environmental_governance": {
+        "historical": -0.5676,
+        "current": -0.5905,
+        "trajectory": -0.0201,
+        "note": "World Bank governance quality blended with forest-cover performance as an environmental-governance proxy. This live proxy combines governance quality with ecosystem stewardship.",
+        "evidence_refs": [
+          "https://api.worldbank.org/v2/country/PAK/indicator/RQ.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/PAK/indicator/RL.EST?format=json&per_page=400&date=2005%3A2025&source=2",
+          "https://api.worldbank.org/v2/country/PAK/indicator/AG.LND.FRST.ZS?format=json&per_page=400&date=2005%3A2025"
+        ]
+      },
+      "legislative_momentum": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://sdpi.org/"
+        ]
+      },
+      "green_budget_priority": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://www.pbs.gov.pk/"
+        ]
+      },
+      "adaptation_spending": {
+        "historical": 0.92,
+        "current": 1.0,
+        "trajectory": 0.126,
+        "note": "Domestic source-recency overlay built from official and country-focused pages. Latest traced updates clustered around 2026.",
+        "evidence_refs": [
+          "https://sdpi.org/"
+        ]
+      }
+    }
+  }
+}

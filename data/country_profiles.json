@@ -1,0 +1,122 @@
+[
+  {
+    "code": "CHN",
+    "name": "China",
+    "groups": ["major-emitter", "major-consumer", "future-contributor"],
+    "latitude": 39.9042,
+    "longitude": 116.4074,
+    "note": "Seed priority profile. Replace with authoritative cohort selection in production."
+  },
+  {
+    "code": "USA",
+    "name": "United States",
+    "groups": ["major-emitter", "major-consumer", "major-waste-producer"],
+    "latitude": 38.9072,
+    "longitude": -77.0369,
+    "note": "Seed priority profile. Replace with authoritative cohort selection in production."
+  },
+  {
+    "code": "IND",
+    "name": "India",
+    "groups": ["major-emitter", "future-contributor", "vulnerable"],
+    "latitude": 28.6139,
+    "longitude": 77.2090,
+    "note": "Seed priority profile. Replace with authoritative cohort selection in production."
+  },
+  {
+    "code": "RUS",
+    "name": "Russia",
+    "groups": ["major-emitter", "energy-exporter"],
+    "latitude": 55.7558,
+    "longitude": 37.6173,
+    "note": "Seed priority profile. Replace with authoritative cohort selection in production."
+  },
+  {
+    "code": "JPN",
+    "name": "Japan",
+    "groups": ["major-emitter", "major-consumer"],
+    "latitude": 35.6762,
+    "longitude": 139.6503,
+    "note": "Seed priority profile. Replace with authoritative cohort selection in production."
+  },
+  {
+    "code": "DEU",
+    "name": "Germany",
+    "groups": ["major-emitter", "industrial-economy"],
+    "latitude": 52.5200,
+    "longitude": 13.4050,
+    "note": "Seed priority profile. Replace with authoritative cohort selection in production."
+  },
+  {
+    "code": "IDN",
+    "name": "Indonesia",
+    "groups": ["major-emitter", "forest-risk", "vulnerable"],
+    "latitude": -6.2088,
+    "longitude": 106.8456,
+    "note": "Seed priority profile. Replace with authoritative cohort selection in production."
+  },
+  {
+    "code": "SAU",
+    "name": "Saudi Arabia",
+    "groups": ["major-emitter", "energy-exporter"],
+    "latitude": 24.7136,
+    "longitude": 46.6753,
+    "note": "Seed priority profile. Replace with authoritative cohort selection in production."
+  },
+  {
+    "code": "IRN",
+    "name": "Iran",
+    "groups": ["major-emitter", "water-stress"],
+    "latitude": 35.6892,
+    "longitude": 51.3890,
+    "note": "Seed priority profile. Replace with authoritative cohort selection in production."
+  },
+  {
+    "code": "KOR",
+    "name": "South Korea",
+    "groups": ["major-emitter", "major-consumer", "industrial-economy"],
+    "latitude": 37.5665,
+    "longitude": 126.9780,
+    "note": "Seed priority profile. Replace with authoritative cohort selection in production."
+  },
+  {
+    "code": "BGD",
+    "name": "Bangladesh",
+    "groups": ["vulnerable", "delta-country"],
+    "latitude": 23.8103,
+    "longitude": 90.4125,
+    "note": "Seed priority profile. Replace with authoritative cohort selection in production."
+  },
+  {
+    "code": "PAK",
+    "name": "Pakistan",
+    "groups": ["vulnerable", "water-stress"],
+    "latitude": 33.6844,
+    "longitude": 73.0479,
+    "note": "Seed priority profile. Replace with authoritative cohort selection in production."
+  },
+  {
+    "code": "PHL",
+    "name": "Philippines",
+    "groups": ["vulnerable", "archipelago"],
+    "latitude": 14.5995,
+    "longitude": 120.9842,
+    "note": "Seed priority profile. Replace with authoritative cohort selection in production."
+  },
+  {
+    "code": "NGA",
+    "name": "Nigeria",
+    "groups": ["vulnerable", "energy-producer", "future-contributor"],
+    "latitude": 9.0765,
+    "longitude": 7.3986,
+    "note": "Seed priority profile. Replace with authoritative cohort selection in production."
+  },
+  {
+    "code": "VNM",
+    "name": "Vietnam",
+    "groups": ["vulnerable", "industrial-economy", "coastal"],
+    "latitude": 21.0278,
+    "longitude": 105.8342,
+    "note": "Seed priority profile. Replace with authoritative cohort selection in production."
+  }
+]
